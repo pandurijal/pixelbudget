@@ -1,0 +1,129 @@
+{
+  "records": [
+    {
+      "budget_percent": 1,
+      "seed": 0,
+      "val_acc": 0.11060000211000443,
+      "test_acc": 0.11330000311136246
+    },
+    {
+      "budget_percent": 1,
+      "seed": 1,
+      "val_acc": 0.11180000007152557,
+      "test_acc": 0.11349999904632568
+    },
+    {
+      "budget_percent": 1,
+      "seed": 2,
+      "val_acc": 0.11259999871253967,
+      "test_acc": 0.11500000208616257
+    },
+    {
+      "budget_percent": 1,
+      "seed": 3,
+      "val_acc": 0.08659999817609787,
+      "test_acc": 0.08950000256299973
+    },
+    {
+      "budget_percent": 1,
+      "seed": 4,
+      "val_acc": 0.11400000005960464,
+      "test_acc": 0.11540000140666962
+    },
+    {
+      "budget_percent": 1,
+      "seed": 5,
+      "val_acc": 0.14820000529289246,
+      "test_acc": 0.14740000665187836
+    },
+    {
+      "budget_percent": 1,
+      "seed": 6,
+      "val_acc": 0.11379999667406082,
+      "test_acc": 0.1152999997138977
+    },
+    {
+      "budget_percent": 1,
+      "seed": 7,
+      "val_acc": 0.1265999972820282,
+      "test_acc": 0.1282999962568283
+    },
+    {
+      "budget_percent": 1,
+      "seed": 8,
+      "val_acc": 0.10760000348091125,
+      "test_acc": 0.10980000346899033
+    },
+    {
+      "budget_percent": 1,
+      "seed": 9,
+      "val_acc": 0.11159999668598175,
+      "test_acc": 0.11349999904632568
+    },
+    {
+      "budget_percent": 10,
+      "seed": 0,
+      "val_acc": 0.1340000033378601,
+      "test_acc": 0.13449999690055847
+    },
+    {
+      "budget_percent": 10,
+      "seed": 1,
+      "val_acc": 0.09860000014305115,
+      "test_acc": 0.0917000025510788
+    },
+    {
+      "budget_percent": 10,
+      "seed": 2,
+      "val_acc": 0.09440000355243683,
+      "test_acc": 0.09080000221729279
+    },
+    {
+      "budget_percent": 10,
+      "seed": 3,
+      "val_acc": 0.0989999994635582,
+      "test_acc": 0.09619999676942825
+    },
+    {
+      "budget_percent": 10,
+      "seed": 4,
+      "val_acc": 0.13680000603199005,
+      "test_acc": 0.13670000433921814
+    },
+    {
+      "budget_percent": 10,
+      "seed": 5,
+      "val_acc": 0.10939999669790268,
+      "test_acc": 0.11249999701976776
+    },
+    {
+      "budget_percent": 10,
+      "seed": 6,
+      "val_acc": 0.1151999980211258,
+      "test_acc": 0.11720000207424164
+    },
+    {
+      "budget_percent": 10,
+      "seed": 7,
+      "val_acc": 0.11420000344514847,
+      "test_acc": 0.1120000034570694
+    },
+    {
+      "budget_percent": 10,
+      "seed": 8,
+      "val_acc": 0.12839999794960022,
+      "test_acc": 0.13099999725818634
+    },
+    {
+      "budget_percent": 10,
+      "seed": 9,
+      "val_acc": 0.12359999865293503,
+      "test_acc": 0.12680000066757202
+    }
+  ],
+  "chance_uniform": 0.1,
+  "majority_class_share_test": 0.11349999904632568,
+  "penalty": 1.0,
+  "temp_end": 0.05,
+  "epochs": 15
+}

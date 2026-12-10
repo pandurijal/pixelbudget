@@ -1,0 +1,237 @@
+{
+  "strategies": {
+    "random": {
+      "grid": [
+        {
+          "lr": 0.0003,
+          "epochs": 15,
+          "mean_val_acc": 0.7208999991416931
+        },
+        {
+          "lr": 0.0003,
+          "epochs": 30,
+          "mean_val_acc": 0.7615000009536743
+        },
+        {
+          "lr": 0.001,
+          "epochs": 15,
+          "mean_val_acc": 0.781900018453598
+        },
+        {
+          "lr": 0.001,
+          "epochs": 30,
+          "mean_val_acc": 0.8043999969959259
+        },
+        {
+          "lr": 0.003,
+          "epochs": 15,
+          "mean_val_acc": 0.8143999874591827
+        },
+        {
+          "lr": 0.003,
+          "epochs": 30,
+          "mean_val_acc": 0.8258000016212463
+        }
+      ],
+      "best": {
+        "lr": 0.003,
+        "epochs": 30
+      }
+    },
+    "uniform": {
+      "grid": [
+        {
+          "lr": 0.0003,
+          "epochs": 15,
+          "mean_val_acc": 0.7170000076293945
+        },
+        {
+          "lr": 0.0003,
+          "epochs": 30,
+          "mean_val_acc": 0.7445000112056732
+        },
+        {
+          "lr": 0.001,
+          "epochs": 15,
+          "mean_val_acc": 0.7732000052928925
+        },
+        {
+          "lr": 0.001,
+          "epochs": 30,
+          "mean_val_acc": 0.803600013256073
+        },
+        {
+          "lr": 0.003,
+          "epochs": 15,
+          "mean_val_acc": 0.813400000333786
+        },
+        {
+          "lr": 0.003,
+          "epochs": 30,
+          "mean_val_acc": 0.823199987411499
+        }
+      ],
+      "best": {
+        "lr": 0.003,
+        "epochs": 30
+      }
+    },
+    "variance": {
+      "grid": [
+        {
+          "lr": 0.0003,
+          "epochs": 15,
+          "mean_val_acc": 0.7583000063896179
+        },
+        {
+          "lr": 0.0003,
+          "epochs": 30,
+          "mean_val_acc": 0.8011000156402588
+        },
+        {
+          "lr": 0.001,
+          "epochs": 15,
+          "mean_val_acc": 0.8264000117778778
+        },
+        {
+          "lr": 0.001,
+          "epochs": 30,
+          "mean_val_acc": 0.8471999764442444
+        },
+        {
+          "lr": 0.003,
+          "epochs": 15,
+          "mean_val_acc": 0.8526999950408936
+        },
+        {
+          "lr": 0.003,
+          "epochs": 30,
+          "mean_val_acc": 0.8700000047683716
+        }
+      ],
+      "best": {
+        "lr": 0.003,
+        "epochs": 30
+      }
+    },
+    "anova": {
+      "grid": [
+        {
+          "lr": 0.0003,
+          "epochs": 15,
+          "mean_val_acc": 0.748199999332428
+        },
+        {
+          "lr": 0.0003,
+          "epochs": 30,
+          "mean_val_acc": 0.7800000011920929
+        },
+        {
+          "lr": 0.001,
+          "epochs": 15,
+          "mean_val_acc": 0.7910999953746796
+        },
+        {
+          "lr": 0.001,
+          "epochs": 30,
+          "mean_val_acc": 0.8121999800205231
+        },
+        {
+          "lr": 0.003,
+          "epochs": 15,
+          "mean_val_acc": 0.8194999992847443
+        },
+        {
+          "lr": 0.003,
+          "epochs": 30,
+          "mean_val_acc": 0.8306999802589417
+        }
+      ],
+      "best": {
+        "lr": 0.003,
+        "epochs": 30
+      }
+    },
+    "l1": {
+      "grid": [
+        {
+          "lr": 0.0003,
+          "epochs": 15,
+          "mean_val_acc": 0.8333999812602997
+        },
+        {
+          "lr": 0.0003,
+          "epochs": 30,
+          "mean_val_acc": 0.8589000105857849
+        },
+        {
+          "lr": 0.001,
+          "epochs": 15,
+          "mean_val_acc": 0.8764000236988068
+        },
+        {
+          "lr": 0.001,
+          "epochs": 30,
+          "mean_val_acc": 0.8962000012397766
+        },
+        {
+          "lr": 0.003,
+          "epochs": 15,
+          "mean_val_acc": 0.9063000082969666
+        },
+        {
+          "lr": 0.003,
+          "epochs": 30,
+          "mean_val_acc": 0.9122999906539917
+        }
+      ],
+      "best": {
+        "lr": 0.003,
+        "epochs": 30
+      }
+    },
+    "learned": {
+      "grid": [
+        {
+          "lr": 0.0003,
+          "epochs": 15,
+          "mean_val_acc": 0.8781000077724457
+        },
+        {
+          "lr": 0.0003,
+          "epochs": 30,
+          "mean_val_acc": 0.9054000079631805
+        },
+        {
+          "lr": 0.001,
+          "epochs": 15,
+          "mean_val_acc": 0.9184000194072723
+        },
+        {
+          "lr": 0.001,
+          "epochs": 30,
+          "mean_val_acc": 0.9318000078201294
+        },
+        {
+          "lr": 0.003,
+          "epochs": 15,
+          "mean_val_acc": 0.9359000027179718
+        },
+        {
+          "lr": 0.003,
+          "epochs": 30,
+          "mean_val_acc": 0.9424999952316284
+        }
+      ],
+      "best": {
+        "lr": 0.003,
+        "epochs": 30
+      }
+    }
+  },
+  "tuned_on_budgets_percent": [
+    5
+  ],
+  "seeds": 2,
+  "selection_set": "validation"
+}

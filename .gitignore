@@ -1,0 +1,15 @@
+# data and caches
+research/data/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+# secrets
+.env
+.env.*
+# web (Step 2)
+web/node_modules/
+web/.next/
+web/out/
+.playwright-mcp/

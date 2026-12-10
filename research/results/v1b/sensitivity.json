@@ -1,0 +1,2204 @@
+{
+  "records": [
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.5085999965667725,
+      "test_acc": 0.5224999785423279
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.46160000562667847,
+      "test_acc": 0.4787999987602234
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.4593999981880188,
+      "test_acc": 0.4650999903678894
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.492000013589859,
+      "test_acc": 0.4884999990463257
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.5090000033378601,
+      "test_acc": 0.5214999914169312
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.5759999752044678,
+      "test_acc": 0.576200008392334
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.5690000057220459,
+      "test_acc": 0.574999988079071
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.5680000185966492,
+      "test_acc": 0.5701000094413757
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.5090000033378601,
+      "test_acc": 0.5180000066757202
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.5568000078201294,
+      "test_acc": 0.5548999905586243
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.6241999864578247,
+      "test_acc": 0.6385999917984009
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.578000009059906,
+      "test_acc": 0.5849000215530396
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.5978000164031982,
+      "test_acc": 0.5961999893188477
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.5942000150680542,
+      "test_acc": 0.6062999963760376
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.6212000250816345,
+      "test_acc": 0.6222000122070312
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.5676000118255615,
+      "test_acc": 0.5760999917984009
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.5468000173568726,
+      "test_acc": 0.5446000099182129
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.5564000010490417,
+      "test_acc": 0.5738999843597412
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.5527999997138977,
+      "test_acc": 0.5669999718666077
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.574999988079071,
+      "test_acc": 0.5817999839782715
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.5257999897003174,
+      "test_acc": 0.5282999873161316
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.5117999911308289,
+      "test_acc": 0.5078999996185303
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.5649999976158142,
+      "test_acc": 0.5644000172615051
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.5564000010490417,
+      "test_acc": 0.5654000043869019
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.5356000065803528,
+      "test_acc": 0.5389000177383423
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.5943999886512756,
+      "test_acc": 0.5978999733924866
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.5848000049591064,
+      "test_acc": 0.5885999798774719
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.5843999981880188,
+      "test_acc": 0.5830000042915344
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.6126000285148621,
+      "test_acc": 0.6258000135421753
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.6322000026702881,
+      "test_acc": 0.6358000040054321
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.4618000090122223,
+      "test_acc": 0.46059998869895935
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.49459999799728394,
+      "test_acc": 0.4885999858379364
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.4607999920845032,
+      "test_acc": 0.4634000062942505
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.4722000062465668,
+      "test_acc": 0.475600004196167
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.48100000619888306,
+      "test_acc": 0.48089998960494995
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.5465999841690063,
+      "test_acc": 0.5550000071525574
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.4528000056743622,
+      "test_acc": 0.4580000042915344
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.5008000135421753,
+      "test_acc": 0.5001999735832214
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.5616000294685364,
+      "test_acc": 0.5680999755859375
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.5845999717712402,
+      "test_acc": 0.5918999910354614
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.5961999893188477,
+      "test_acc": 0.6057000160217285
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.524399995803833,
+      "test_acc": 0.5336999893188477
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.5126000046730042,
+      "test_acc": 0.5138000249862671
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.5353999733924866,
+      "test_acc": 0.5339999794960022
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.5845999717712402,
+      "test_acc": 0.5918999910354614
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 0,
+      "val_acc": 0.3467999994754791,
+      "test_acc": 0.3521000146865845
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 1,
+      "val_acc": 0.2840000092983246,
+      "test_acc": 0.27309998869895935
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 2,
+      "val_acc": 0.3278000056743622,
+      "test_acc": 0.3305000066757202
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 3,
+      "val_acc": 0.2754000127315521,
+      "test_acc": 0.2897999882698059
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 4,
+      "val_acc": 0.2921999990940094,
+      "test_acc": 0.2937999963760376
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 0,
+      "val_acc": 0.25859999656677246,
+      "test_acc": 0.2705000042915344
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 1,
+      "val_acc": 0.2648000121116638,
+      "test_acc": 0.27639999985694885
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 2,
+      "val_acc": 0.266400009393692,
+      "test_acc": 0.2777000069618225
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 3,
+      "val_acc": 0.2624000012874603,
+      "test_acc": 0.2687000036239624
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 4,
+      "val_acc": 0.266400009393692,
+      "test_acc": 0.27410000562667847
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.5235999822616577,
+      "test_acc": 0.5447999835014343
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.5511999726295471,
+      "test_acc": 0.5532000064849854
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.49239999055862427,
+      "test_acc": 0.4867999851703644
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.5307999849319458,
+      "test_acc": 0.5335000157356262
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.5314000248908997,
+      "test_acc": 0.5378000140190125
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.4747999906539917,
+      "test_acc": 0.4700999855995178
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.5307999849319458,
+      "test_acc": 0.5146999955177307
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.49380001425743103,
+      "test_acc": 0.5080000162124634
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.5157999992370605,
+      "test_acc": 0.5123999714851379
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.5117999911308289,
+      "test_acc": 0.5246000289916992
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.607200026512146,
+      "test_acc": 0.6067000031471252
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.5917999744415283,
+      "test_acc": 0.5875999927520752
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.5216000080108643,
+      "test_acc": 0.5120000243186951
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.6039999723434448,
+      "test_acc": 0.6212999820709229
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.6075999736785889,
+      "test_acc": 0.6092000007629395
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.5267999768257141,
+      "test_acc": 0.5246999859809875
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.5386000275611877,
+      "test_acc": 0.5392000079154968
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.5776000022888184,
+      "test_acc": 0.5770999789237976
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.5708000063896179,
+      "test_acc": 0.5791000127792358
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.5450000166893005,
+      "test_acc": 0.5461999773979187
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.5938000082969666,
+      "test_acc": 0.608299970626831
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.616599977016449,
+      "test_acc": 0.6121000051498413
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.6126000285148621,
+      "test_acc": 0.6144999861717224
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.61080002784729,
+      "test_acc": 0.6234999895095825
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.6050000190734863,
+      "test_acc": 0.6312999725341797
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.6194000244140625,
+      "test_acc": 0.6166999936103821
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.6269999742507935,
+      "test_acc": 0.6233000159263611
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.6549999713897705,
+      "test_acc": 0.6694999933242798
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.6114000082015991,
+      "test_acc": 0.6222000122070312
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.6123999953269958,
+      "test_acc": 0.6334999799728394
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.48660001158714294,
+      "test_acc": 0.4884999990463257
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.5022000074386597,
+      "test_acc": 0.5044999718666077
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.5180000066757202,
+      "test_acc": 0.5217999815940857
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.5198000073432922,
+      "test_acc": 0.5307000279426575
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.504800021648407,
+      "test_acc": 0.5085999965667725
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.492000013589859,
+      "test_acc": 0.49639999866485596
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.4918000102043152,
+      "test_acc": 0.48829999566078186
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.4918000102043152,
+      "test_acc": 0.4936999976634979
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.5253999829292297,
+      "test_acc": 0.5358999967575073
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.5088000297546387,
+      "test_acc": 0.5149000287055969
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.4790000021457672,
+      "test_acc": 0.46779999136924744
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.5049999952316284,
+      "test_acc": 0.501800000667572
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.5112000107765198,
+      "test_acc": 0.5054000020027161
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.5112000107765198,
+      "test_acc": 0.5145999789237976
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.5371999740600586,
+      "test_acc": 0.5440999865531921
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 0,
+      "val_acc": 0.3571999967098236,
+      "test_acc": 0.36329999566078186
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 1,
+      "val_acc": 0.2863999903202057,
+      "test_acc": 0.27889999747276306
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 2,
+      "val_acc": 0.3328000009059906,
+      "test_acc": 0.33899998664855957
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 3,
+      "val_acc": 0.27799999713897705,
+      "test_acc": 0.29260000586509705
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 4,
+      "val_acc": 0.29840001463890076,
+      "test_acc": 0.2937999963760376
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 0,
+      "val_acc": 0.27219998836517334,
+      "test_acc": 0.28290000557899475
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 1,
+      "val_acc": 0.2702000141143799,
+      "test_acc": 0.28060001134872437
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 2,
+      "val_acc": 0.272599995136261,
+      "test_acc": 0.28189998865127563
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 3,
+      "val_acc": 0.2727999985218048,
+      "test_acc": 0.28209999203681946
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 4,
+      "val_acc": 0.2720000147819519,
+      "test_acc": 0.2831000089645386
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.9495999813079834,
+      "test_acc": 0.9506999850273132
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.9452000260353088,
+      "test_acc": 0.9509999752044678
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.9473999738693237,
+      "test_acc": 0.9495999813079834
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.9458000063896179,
+      "test_acc": 0.9498999714851379
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.9430000185966492,
+      "test_acc": 0.9476000070571899
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.9502000212669373,
+      "test_acc": 0.9524999856948853
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.9455999732017517,
+      "test_acc": 0.9470999836921692
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.946399986743927,
+      "test_acc": 0.9480999708175659
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.9458000063896179,
+      "test_acc": 0.9477999806404114
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.9434000253677368,
+      "test_acc": 0.9452999830245972
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.9467999935150146,
+      "test_acc": 0.9487000107765198
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.9458000063896179,
+      "test_acc": 0.9483000040054321
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.9459999799728394,
+      "test_acc": 0.9480000138282776
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.944599986076355,
+      "test_acc": 0.9447000026702881
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.9434000253677368,
+      "test_acc": 0.9463000297546387
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.9462000131607056,
+      "test_acc": 0.9460999965667725
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.944599986076355,
+      "test_acc": 0.946399986743927
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.9417999982833862,
+      "test_acc": 0.9451000094413757
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.9448000192642212,
+      "test_acc": 0.9416999816894531
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.9434000253677368,
+      "test_acc": 0.9467999935150146
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.951200008392334,
+      "test_acc": 0.9506000280380249
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.944599986076355,
+      "test_acc": 0.9524999856948853
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.9444000124931335,
+      "test_acc": 0.9509000182151794
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.9498000144958496,
+      "test_acc": 0.9498000144958496
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.9441999793052673,
+      "test_acc": 0.9491999745368958
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.9516000151634216,
+      "test_acc": 0.9506999850273132
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.9459999799728394,
+      "test_acc": 0.9534000158309937
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.9473999738693237,
+      "test_acc": 0.9526000022888184
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.9473999738693237,
+      "test_acc": 0.9509000182151794
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.9453999996185303,
+      "test_acc": 0.9496999979019165
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.9358000159263611,
+      "test_acc": 0.9398999810218811
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.9264000058174133,
+      "test_acc": 0.9307000041007996
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.9345999956130981,
+      "test_acc": 0.9376000165939331
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.9358000159263611,
+      "test_acc": 0.9388999938964844
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.9359999895095825,
+      "test_acc": 0.942799985408783
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.9480000138282776,
+      "test_acc": 0.9520000219345093
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.949999988079071,
+      "test_acc": 0.9513999819755554
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.9508000016212463,
+      "test_acc": 0.9527999758720398
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.9484000205993652,
+      "test_acc": 0.9474999904632568
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.9485999941825867,
+      "test_acc": 0.9501000046730042
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.9495999813079834,
+      "test_acc": 0.949999988079071
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.948199987411499,
+      "test_acc": 0.9516000151634216
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.9498000144958496,
+      "test_acc": 0.9498000144958496
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.9506000280380249,
+      "test_acc": 0.9523000121116638
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.949400007724762,
+      "test_acc": 0.9505000114440918
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 0,
+      "val_acc": 0.866599977016449,
+      "test_acc": 0.8694999814033508
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 1,
+      "val_acc": 0.8379999995231628,
+      "test_acc": 0.8418999910354614
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 2,
+      "val_acc": 0.8345999717712402,
+      "test_acc": 0.8374999761581421
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 3,
+      "val_acc": 0.852400004863739,
+      "test_acc": 0.8553000092506409
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 4,
+      "val_acc": 0.8895999789237976,
+      "test_acc": 0.883400022983551
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 0,
+      "val_acc": 0.8766000270843506,
+      "test_acc": 0.887499988079071
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 1,
+      "val_acc": 0.8715999722480774,
+      "test_acc": 0.8851000070571899
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 2,
+      "val_acc": 0.8737999796867371,
+      "test_acc": 0.8837000131607056
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 3,
+      "val_acc": 0.8736000061035156,
+      "test_acc": 0.8838000297546387
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 15,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 4,
+      "val_acc": 0.8772000074386597,
+      "test_acc": 0.8858000040054321
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.9585999846458435,
+      "test_acc": 0.9616000056266785
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.9562000036239624,
+      "test_acc": 0.9610000252723694
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.9589999914169312,
+      "test_acc": 0.9603999853134155
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.9602000117301941,
+      "test_acc": 0.960099995136261
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.9595999717712402,
+      "test_acc": 0.961899995803833
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.9620000123977661,
+      "test_acc": 0.9632999897003174
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.9595999717712402,
+      "test_acc": 0.9617999792098999
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.9603999853134155,
+      "test_acc": 0.9621000289916992
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.9584000110626221,
+      "test_acc": 0.9610999822616577
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.9585999846458435,
+      "test_acc": 0.9641000032424927
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.9595999717712402,
+      "test_acc": 0.9617999792098999
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.95660001039505,
+      "test_acc": 0.9635999798774719
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.9563999772071838,
+      "test_acc": 0.9629999995231628
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.9580000042915344,
+      "test_acc": 0.9584000110626221
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.9581999778747559,
+      "test_acc": 0.9607999920845032
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.9595999717712402,
+      "test_acc": 0.9592999815940857
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.9571999907493591,
+      "test_acc": 0.9578999876976013
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.9556000232696533,
+      "test_acc": 0.9599000215530396
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.9545999765396118,
+      "test_acc": 0.9610999822616577
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.9575999975204468,
+      "test_acc": 0.9606999754905701
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.9602000117301941,
+      "test_acc": 0.963699996471405
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.9621999859809875,
+      "test_acc": 0.9643999934196472
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.9585999846458435,
+      "test_acc": 0.9638000130653381
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.9598000049591064,
+      "test_acc": 0.9634000062942505
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.9598000049591064,
+      "test_acc": 0.9616000056266785
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.9610000252723694,
+      "test_acc": 0.9623000025749207
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.9613999724388123,
+      "test_acc": 0.9639000296592712
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.9616000056266785,
+      "test_acc": 0.9610999822616577
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.9617999792098999,
+      "test_acc": 0.9624000191688538
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.9603999853134155,
+      "test_acc": 0.9614999890327454
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 0,
+      "val_acc": 0.95660001039505,
+      "test_acc": 0.9603999853134155
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 1,
+      "val_acc": 0.9485999941825867,
+      "test_acc": 0.9532999992370605
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 2,
+      "val_acc": 0.9567999839782715,
+      "test_acc": 0.9563000202178955
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 3,
+      "val_acc": 0.953000009059906,
+      "test_acc": 0.9550999999046326
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "seed": 4,
+      "val_acc": 0.9545999765396118,
+      "test_acc": 0.954800009727478
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 0,
+      "val_acc": 0.9592000246047974,
+      "test_acc": 0.9617000222206116
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 1,
+      "val_acc": 0.9634000062942505,
+      "test_acc": 0.9629999995231628
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 2,
+      "val_acc": 0.9603999853134155,
+      "test_acc": 0.9625999927520752
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 3,
+      "val_acc": 0.9592000246047974,
+      "test_acc": 0.9635999798774719
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.1,
+      "seed": 4,
+      "val_acc": 0.9602000117301941,
+      "test_acc": 0.9621000289916992
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 0,
+      "val_acc": 0.9592000246047974,
+      "test_acc": 0.9628999829292297
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 1,
+      "val_acc": 0.9602000117301941,
+      "test_acc": 0.9635999798774719
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 2,
+      "val_acc": 0.9616000056266785,
+      "test_acc": 0.9617999792098999
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 3,
+      "val_acc": 0.9584000110626221,
+      "test_acc": 0.961899995803833
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "seed": 4,
+      "val_acc": 0.9588000178337097,
+      "test_acc": 0.965399980545044
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 0,
+      "val_acc": 0.8859999775886536,
+      "test_acc": 0.8888999819755554
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 1,
+      "val_acc": 0.8569999933242798,
+      "test_acc": 0.8597000241279602
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 2,
+      "val_acc": 0.8601999878883362,
+      "test_acc": 0.859000027179718
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 3,
+      "val_acc": 0.878600001335144,
+      "test_acc": 0.8773000240325928
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 4,
+      "val_acc": 0.9089999794960022,
+      "test_acc": 0.9010999798774719
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 0,
+      "val_acc": 0.9020000100135803,
+      "test_acc": 0.9089999794960022
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 1,
+      "val_acc": 0.8966000080108643,
+      "test_acc": 0.9035000205039978
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 2,
+      "val_acc": 0.899399995803833,
+      "test_acc": 0.9032999873161316
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 3,
+      "val_acc": 0.8978000283241272,
+      "test_acc": 0.90420001745224
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "epochs": 30,
+      "penalty": null,
+      "temp_end": null,
+      "seed": 4,
+      "val_acc": 0.902999997138977,
+      "test_acc": 0.9088000059127808
+    }
+  ]
+}

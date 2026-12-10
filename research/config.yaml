@@ -1,0 +1,61 @@
+# All settings for the experiment. Nothing is hard-coded elsewhere.
+seeds: 20                     # number of seeds (0..seeds-1); v1 used 5
+budgets_percent: [1, 2, 5, 10, 25, 100]
+
+# data
+data_root: data
+val_size: 5000                # taken from the 60,000 training images
+split_seed: 1234
+
+# classifier (same for every strategy)
+hidden: 64
+epochs: 15                    # final classifier, identical for all strategies
+batch_size: 256
+lr: 0.001
+
+# learned strategy, Stage A (joint training with a soft mask)
+learned_epochs: 15
+score_lr: 0.05
+penalty: 1.0                  # weight of ((sum(mask) - k) / k)^2
+temp_start: 1.0               # sigmoid(score / T), T annealed geometrically
+temp_end: 0.05
+
+# hyperparameter search (validation set only, learned strategy only)
+tune_budgets_percent: [5]
+tune_penalties: [0.1, 1.0, 10.0]
+tune_temp_ends: [0.5, 0.05]
+tune_seeds: 2
+
+# label-shuffle control (train labels shuffled, validation/test labels real)
+shuffle_seeds: 50             # v1b used 10
+shuffle_train_seed_offset: 1000   # train-label permutation seed = offset + seed
+shuffle_val_seed_offset: 2000     # validation-label permutation seed = offset + seed
+shuffle_budgets_percent: [1, 10]
+
+# sensitivity of the learned strategy (every cell reported on validation and test)
+sens_budgets_percent: [1, 10]
+sens_penalties: [0.1, 1.0, 10.0]
+sens_temp_ends: [0.5, 0.1, 0.05]
+sens_epochs: [15, 30]         # applied to Stage A and to the final classifier
+sens_seeds: 5
+
+# optional per-strategy training settings (chosen on validation at tune_budgets_percent, tune_seeds seeds)
+tune_train_lrs: [0.0003, 0.001, 0.003]
+tune_train_epochs: [15, 30]
+
+# statistics
+bootstrap_resamples: 10000
+bootstrap_seed: 0
+
+# sanity checks
+sanity_tol: 0.01              # max |accuracy - unmasked baseline| at 100 percent
+
+# examples for the web page
+n_examples: 20
+examples_seed: 7
+
+result_dir: results
+
+# Gaussian noise experiment (pixels in [0, 1]; noise only on kept pixels; no clipping)
+noise_sigmas: [0.0, 0.1, 0.3, 0.5]
+noise_seeds: 10

@@ -1,0 +1,44 @@
+{
+  "grid": [
+    {
+      "penalty": 0.1,
+      "temp_end": 0.5,
+      "mean_val_acc": 0.9009999930858612
+    },
+    {
+      "penalty": 0.1,
+      "temp_end": 0.05,
+      "mean_val_acc": 0.9120000004768372
+    },
+    {
+      "penalty": 1.0,
+      "temp_end": 0.5,
+      "mean_val_acc": 0.8766000270843506
+    },
+    {
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "mean_val_acc": 0.9184000194072723
+    },
+    {
+      "penalty": 10.0,
+      "temp_end": 0.5,
+      "mean_val_acc": 0.844899982213974
+    },
+    {
+      "penalty": 10.0,
+      "temp_end": 0.05,
+      "mean_val_acc": 0.9154999852180481
+    }
+  ],
+  "best": {
+    "penalty": 1.0,
+    "temp_end": 0.05,
+    "mean_val_acc": 0.9184000194072723
+  },
+  "tuned_on_budgets_percent": [
+    5
+  ],
+  "seeds": 2,
+  "selection_set": "validation"
+}

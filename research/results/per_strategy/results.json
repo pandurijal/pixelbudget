@@ -1,0 +1,5271 @@
+{
+  "metric": "test_acc",
+  "final_test_evaluation": true,
+  "config": {
+    "seeds": 20,
+    "budgets_percent": [
+      1,
+      2,
+      5,
+      10,
+      25,
+      100
+    ],
+    "data_root": "data",
+    "val_size": 5000,
+    "split_seed": 1234,
+    "hidden": 64,
+    "epochs": 15,
+    "batch_size": 256,
+    "lr": 0.001,
+    "learned_epochs": 15,
+    "score_lr": 0.05,
+    "penalty": 1.0,
+    "temp_start": 1.0,
+    "temp_end": 0.05,
+    "tune_budgets_percent": [
+      5
+    ],
+    "tune_penalties": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "tune_temp_ends": [
+      0.5,
+      0.05
+    ],
+    "tune_seeds": 2,
+    "sanity_tol": 0.01,
+    "shuffle_seeds": 50,
+    "shuffle_train_seed_offset": 1000,
+    "shuffle_val_seed_offset": 2000,
+    "tune_train_lrs": [
+      0.0003,
+      0.001,
+      0.003
+    ],
+    "tune_train_epochs": [
+      15,
+      30
+    ],
+    "shuffle_budgets_percent": [
+      1,
+      10
+    ],
+    "sens_budgets_percent": [
+      1,
+      10
+    ],
+    "sens_penalties": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "sens_temp_ends": [
+      0.5,
+      0.1,
+      0.05
+    ],
+    "sens_epochs": [
+      15,
+      30
+    ],
+    "sens_seeds": 5,
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 0,
+    "n_examples": 20,
+    "examples_seed": 7,
+    "result_dir": "results"
+  },
+  "tuning": {
+    "grid": [
+      {
+        "penalty": 0.1,
+        "temp_end": 0.5,
+        "mean_val_acc": 0.9009999930858612
+      },
+      {
+        "penalty": 0.1,
+        "temp_end": 0.05,
+        "mean_val_acc": 0.9120000004768372
+      },
+      {
+        "penalty": 1.0,
+        "temp_end": 0.5,
+        "mean_val_acc": 0.8766000270843506
+      },
+      {
+        "penalty": 1.0,
+        "temp_end": 0.05,
+        "mean_val_acc": 0.9184000194072723
+      },
+      {
+        "penalty": 10.0,
+        "temp_end": 0.5,
+        "mean_val_acc": 0.844899982213974
+      },
+      {
+        "penalty": 10.0,
+        "temp_end": 0.05,
+        "mean_val_acc": 0.9154999852180481
+      }
+    ],
+    "best": {
+      "penalty": 1.0,
+      "temp_end": 0.05,
+      "mean_val_acc": 0.9184000194072723
+    },
+    "tuned_on_budgets_percent": [
+      5
+    ],
+    "seeds": 2,
+    "selection_set": "validation"
+  },
+  "unmasked_baseline": {
+    "0": {
+      "val_acc": 0.9679999947547913,
+      "test_acc": 0.9710999727249146
+    },
+    "1": {
+      "val_acc": 0.9702000021934509,
+      "test_acc": 0.9726999998092651
+    },
+    "2": {
+      "val_acc": 0.9682000279426575,
+      "test_acc": 0.9718999862670898
+    },
+    "3": {
+      "val_acc": 0.9684000015258789,
+      "test_acc": 0.9714999794960022
+    },
+    "4": {
+      "val_acc": 0.9652000069618225,
+      "test_acc": 0.9711999893188477
+    },
+    "5": {
+      "val_acc": 0.9684000015258789,
+      "test_acc": 0.9721999764442444
+    },
+    "6": {
+      "val_acc": 0.9656000137329102,
+      "test_acc": 0.9671000242233276
+    },
+    "7": {
+      "val_acc": 0.9664000272750854,
+      "test_acc": 0.9703999757766724
+    },
+    "8": {
+      "val_acc": 0.967199981212616,
+      "test_acc": 0.9706000089645386
+    },
+    "9": {
+      "val_acc": 0.9670000076293945,
+      "test_acc": 0.9710000157356262
+    },
+    "10": {
+      "val_acc": 0.9666000008583069,
+      "test_acc": 0.9696999788284302
+    },
+    "11": {
+      "val_acc": 0.9688000082969666,
+      "test_acc": 0.9726999998092651
+    },
+    "12": {
+      "val_acc": 0.9664000272750854,
+      "test_acc": 0.9708999991416931
+    },
+    "13": {
+      "val_acc": 0.9696000218391418,
+      "test_acc": 0.9718000292778015
+    },
+    "14": {
+      "val_acc": 0.9679999947547913,
+      "test_acc": 0.9697999954223633
+    },
+    "15": {
+      "val_acc": 0.9700000286102295,
+      "test_acc": 0.9710999727249146
+    },
+    "16": {
+      "val_acc": 0.9682000279426575,
+      "test_acc": 0.9700000286102295
+    },
+    "17": {
+      "val_acc": 0.9670000076293945,
+      "test_acc": 0.9707000255584717
+    },
+    "18": {
+      "val_acc": 0.9678000211715698,
+      "test_acc": 0.9718999862670898
+    },
+    "19": {
+      "val_acc": 0.9703999757766724,
+      "test_acc": 0.9708999991416931
+    }
+  },
+  "records": [
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 0,
+      "val_acc": 0.3646000027656555,
+      "test_acc": 0.36800000071525574
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 0,
+      "val_acc": 0.2773999869823456,
+      "test_acc": 0.2833999991416931
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 0,
+      "val_acc": 0.5504000186920166,
+      "test_acc": 0.5623999834060669
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 0,
+      "val_acc": 0.5631999969482422,
+      "test_acc": 0.5753999948501587
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 0,
+      "val_acc": 0.5361999869346619,
+      "test_acc": 0.5496000051498413
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 0,
+      "val_acc": 0.6570000052452087,
+      "test_acc": 0.6798999905586243
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 0,
+      "val_acc": 0.4198000133037567,
+      "test_acc": 0.4417000114917755
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 0,
+      "val_acc": 0.4848000109195709,
+      "test_acc": 0.48739999532699585
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 0,
+      "val_acc": 0.6787999868392944,
+      "test_acc": 0.6840999722480774
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 0,
+      "val_acc": 0.703000009059906,
+      "test_acc": 0.7089999914169312
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 0,
+      "val_acc": 0.72079998254776,
+      "test_acc": 0.7251999974250793
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 0,
+      "val_acc": 0.8245999813079834,
+      "test_acc": 0.8393999934196472
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 0,
+      "val_acc": 0.8795999884605408,
+      "test_acc": 0.8844000101089478
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 0,
+      "val_acc": 0.8240000009536743,
+      "test_acc": 0.8291000127792358
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 0,
+      "val_acc": 0.8740000128746033,
+      "test_acc": 0.8723000288009644
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 0,
+      "val_acc": 0.8303999900817871,
+      "test_acc": 0.8309000134468079
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 0,
+      "val_acc": 0.9187999963760376,
+      "test_acc": 0.9168000221252441
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 0,
+      "val_acc": 0.9426000118255615,
+      "test_acc": 0.9445000290870667
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 0,
+      "val_acc": 0.8984000086784363,
+      "test_acc": 0.9010000228881836
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 0,
+      "val_acc": 0.9129999876022339,
+      "test_acc": 0.9199000000953674
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 0,
+      "val_acc": 0.9200000166893005,
+      "test_acc": 0.9171000123023987
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 0,
+      "val_acc": 0.8870000243186951,
+      "test_acc": 0.9000999927520752
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 0,
+      "val_acc": 0.9444000124931335,
+      "test_acc": 0.9506000280380249
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 0,
+      "val_acc": 0.9657999873161316,
+      "test_acc": 0.964900016784668
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 0,
+      "val_acc": 0.9553999900817871,
+      "test_acc": 0.9564999938011169
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 0,
+      "val_acc": 0.9696000218391418,
+      "test_acc": 0.97079998254776
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 0,
+      "val_acc": 0.9599999785423279,
+      "test_acc": 0.9657999873161316
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 0,
+      "val_acc": 0.9624000191688538,
+      "test_acc": 0.9617999792098999
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 0,
+      "val_acc": 0.9666000008583069,
+      "test_acc": 0.9690999984741211
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 0,
+      "val_acc": 0.9693999886512756,
+      "test_acc": 0.9704999923706055
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 1,
+      "val_acc": 0.2921999990940094,
+      "test_acc": 0.2833000123500824
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 1,
+      "val_acc": 0.2768000066280365,
+      "test_acc": 0.2847999930381775
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 1,
+      "val_acc": 0.5508000254631042,
+      "test_acc": 0.5598999857902527
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 1,
+      "val_acc": 0.5619999766349792,
+      "test_acc": 0.570900022983551
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 1,
+      "val_acc": 0.5361999869346619,
+      "test_acc": 0.5480999946594238
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 1,
+      "val_acc": 0.6226000189781189,
+      "test_acc": 0.6384000182151794
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 1,
+      "val_acc": 0.5429999828338623,
+      "test_acc": 0.5630999803543091
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 1,
+      "val_acc": 0.49059998989105225,
+      "test_acc": 0.4880000054836273
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 1,
+      "val_acc": 0.6776000261306763,
+      "test_acc": 0.6820999979972839
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 1,
+      "val_acc": 0.7085999846458435,
+      "test_acc": 0.7099999785423279
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 1,
+      "val_acc": 0.7211999893188477,
+      "test_acc": 0.7200000286102295
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 1,
+      "val_acc": 0.8158000111579895,
+      "test_acc": 0.8251000046730042
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 1,
+      "val_acc": 0.7720000147819519,
+      "test_acc": 0.7717999815940857
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 1,
+      "val_acc": 0.8223999738693237,
+      "test_acc": 0.8314999938011169
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 1,
+      "val_acc": 0.8659999966621399,
+      "test_acc": 0.8720999956130981
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 1,
+      "val_acc": 0.8309999704360962,
+      "test_acc": 0.8348000049591064
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 1,
+      "val_acc": 0.9057999849319458,
+      "test_acc": 0.913100004196167
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 1,
+      "val_acc": 0.9423999786376953,
+      "test_acc": 0.9470999836921692
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 1,
+      "val_acc": 0.8722000122070312,
+      "test_acc": 0.8715999722480774
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 1,
+      "val_acc": 0.9106000065803528,
+      "test_acc": 0.914900004863739
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 1,
+      "val_acc": 0.9165999889373779,
+      "test_acc": 0.9204999804496765
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 1,
+      "val_acc": 0.8980000019073486,
+      "test_acc": 0.8966000080108643
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 1,
+      "val_acc": 0.9458000063896179,
+      "test_acc": 0.9478999972343445
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 1,
+      "val_acc": 0.9639999866485596,
+      "test_acc": 0.9681000113487244
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 1,
+      "val_acc": 0.9613999724388123,
+      "test_acc": 0.9560999870300293
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 1,
+      "val_acc": 0.9684000015258789,
+      "test_acc": 0.9714000225067139
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 1,
+      "val_acc": 0.9613999724388123,
+      "test_acc": 0.9627000093460083
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 1,
+      "val_acc": 0.9610000252723694,
+      "test_acc": 0.9603999853134155
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 1,
+      "val_acc": 0.967199981212616,
+      "test_acc": 0.9693999886512756
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 1,
+      "val_acc": 0.9742000102996826,
+      "test_acc": 0.9750000238418579
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 2,
+      "val_acc": 0.3416000008583069,
+      "test_acc": 0.34689998626708984
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 2,
+      "val_acc": 0.2685999870300293,
+      "test_acc": 0.2777000069618225
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 2,
+      "val_acc": 0.5407999753952026,
+      "test_acc": 0.5508000254631042
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 2,
+      "val_acc": 0.5591999888420105,
+      "test_acc": 0.574400007724762
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 2,
+      "val_acc": 0.5379999876022339,
+      "test_acc": 0.5516999959945679
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 2,
+      "val_acc": 0.598800003528595,
+      "test_acc": 0.5996999740600586
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 2,
+      "val_acc": 0.459199994802475,
+      "test_acc": 0.4641999900341034
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 2,
+      "val_acc": 0.49000000953674316,
+      "test_acc": 0.4893999993801117
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 2,
+      "val_acc": 0.6704000234603882,
+      "test_acc": 0.6796000003814697
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 2,
+      "val_acc": 0.6991999745368958,
+      "test_acc": 0.7003999948501587
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 2,
+      "val_acc": 0.7200000286102295,
+      "test_acc": 0.722000002861023
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 2,
+      "val_acc": 0.7829999923706055,
+      "test_acc": 0.7889999747276306
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 2,
+      "val_acc": 0.8136000037193298,
+      "test_acc": 0.8127999901771545
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 2,
+      "val_acc": 0.8191999793052673,
+      "test_acc": 0.8307999968528748
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 2,
+      "val_acc": 0.8654000163078308,
+      "test_acc": 0.8709999918937683
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 2,
+      "val_acc": 0.8274000287055969,
+      "test_acc": 0.8274000287055969
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 2,
+      "val_acc": 0.9139999747276306,
+      "test_acc": 0.9126999974250793
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 2,
+      "val_acc": 0.9413999915122986,
+      "test_acc": 0.9484000205993652
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 2,
+      "val_acc": 0.873199999332428,
+      "test_acc": 0.8698999881744385
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 2,
+      "val_acc": 0.9053999781608582,
+      "test_acc": 0.9120000004768372
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 2,
+      "val_acc": 0.9120000004768372,
+      "test_acc": 0.920199990272522
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 2,
+      "val_acc": 0.8894000053405762,
+      "test_acc": 0.8962000012397766
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 2,
+      "val_acc": 0.9477999806404114,
+      "test_acc": 0.9514999985694885
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 2,
+      "val_acc": 0.9631999731063843,
+      "test_acc": 0.9664999842643738
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 2,
+      "val_acc": 0.9517999887466431,
+      "test_acc": 0.9546999931335449
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 2,
+      "val_acc": 0.9688000082969666,
+      "test_acc": 0.97079998254776
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 2,
+      "val_acc": 0.9571999907493591,
+      "test_acc": 0.9635000228881836
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 2,
+      "val_acc": 0.9602000117301941,
+      "test_acc": 0.9628999829292297
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 2,
+      "val_acc": 0.9624000191688538,
+      "test_acc": 0.9689000248908997
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 2,
+      "val_acc": 0.9682000279426575,
+      "test_acc": 0.9728999733924866
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 3,
+      "val_acc": 0.28519999980926514,
+      "test_acc": 0.2969000041484833
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 3,
+      "val_acc": 0.2775999903678894,
+      "test_acc": 0.2851000130176544
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 3,
+      "val_acc": 0.5455999970436096,
+      "test_acc": 0.5580000281333923
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 3,
+      "val_acc": 0.5595999956130981,
+      "test_acc": 0.573199987411499
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 3,
+      "val_acc": 0.5364000201225281,
+      "test_acc": 0.5514000058174133
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 3,
+      "val_acc": 0.6079999804496765,
+      "test_acc": 0.6189000010490417
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 3,
+      "val_acc": 0.5001999735832214,
+      "test_acc": 0.49470001459121704
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 3,
+      "val_acc": 0.48240000009536743,
+      "test_acc": 0.4932999908924103
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 3,
+      "val_acc": 0.6761999726295471,
+      "test_acc": 0.6805999875068665
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 3,
+      "val_acc": 0.7044000029563904,
+      "test_acc": 0.7080000042915344
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 3,
+      "val_acc": 0.7139999866485596,
+      "test_acc": 0.7214999794960022
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 3,
+      "val_acc": 0.7961999773979187,
+      "test_acc": 0.8115000128746033
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 3,
+      "val_acc": 0.8109999895095825,
+      "test_acc": 0.808899998664856
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 3,
+      "val_acc": 0.8203999996185303,
+      "test_acc": 0.8295000195503235
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 3,
+      "val_acc": 0.8658000230789185,
+      "test_acc": 0.8712000250816345
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 3,
+      "val_acc": 0.8289999961853027,
+      "test_acc": 0.8241000175476074
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 3,
+      "val_acc": 0.9082000255584717,
+      "test_acc": 0.9114999771118164
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 3,
+      "val_acc": 0.9458000063896179,
+      "test_acc": 0.9467999935150146
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 3,
+      "val_acc": 0.892799973487854,
+      "test_acc": 0.8925999999046326
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 3,
+      "val_acc": 0.9124000072479248,
+      "test_acc": 0.9164999723434448
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 3,
+      "val_acc": 0.9160000085830688,
+      "test_acc": 0.9226999878883362
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 3,
+      "val_acc": 0.8867999911308289,
+      "test_acc": 0.8944000005722046
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 3,
+      "val_acc": 0.9412000179290771,
+      "test_acc": 0.9467999935150146
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 3,
+      "val_acc": 0.9638000130653381,
+      "test_acc": 0.9639999866485596
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 3,
+      "val_acc": 0.95660001039505,
+      "test_acc": 0.9623000025749207
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 3,
+      "val_acc": 0.9679999947547913,
+      "test_acc": 0.968500018119812
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 3,
+      "val_acc": 0.9585999846458435,
+      "test_acc": 0.9629999995231628
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 3,
+      "val_acc": 0.9557999968528748,
+      "test_acc": 0.9621000289916992
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 3,
+      "val_acc": 0.9629999995231628,
+      "test_acc": 0.9678999781608582
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 3,
+      "val_acc": 0.9735999703407288,
+      "test_acc": 0.9732999801635742
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 4,
+      "val_acc": 0.2980000078678131,
+      "test_acc": 0.3041999936103821
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 4,
+      "val_acc": 0.2808000147342682,
+      "test_acc": 0.28600001335144043
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 4,
+      "val_acc": 0.548799991607666,
+      "test_acc": 0.558899998664856
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 4,
+      "val_acc": 0.5631999969482422,
+      "test_acc": 0.5782999992370605
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 4,
+      "val_acc": 0.5410000085830688,
+      "test_acc": 0.5536999702453613
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 4,
+      "val_acc": 0.6349999904632568,
+      "test_acc": 0.6514999866485596
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 4,
+      "val_acc": 0.6805999875068665,
+      "test_acc": 0.6887999773025513
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 4,
+      "val_acc": 0.48260000348091125,
+      "test_acc": 0.48739999532699585
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 4,
+      "val_acc": 0.675599992275238,
+      "test_acc": 0.6818000078201294
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 4,
+      "val_acc": 0.7063999772071838,
+      "test_acc": 0.7106999754905701
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 4,
+      "val_acc": 0.7179999947547913,
+      "test_acc": 0.7271000146865845
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 4,
+      "val_acc": 0.8058000206947327,
+      "test_acc": 0.8155999779701233
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 4,
+      "val_acc": 0.7318000197410583,
+      "test_acc": 0.7405999898910522
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 4,
+      "val_acc": 0.8159999847412109,
+      "test_acc": 0.832099974155426
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 4,
+      "val_acc": 0.8582000136375427,
+      "test_acc": 0.8704000115394592
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 4,
+      "val_acc": 0.8324000239372253,
+      "test_acc": 0.8317999839782715
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 4,
+      "val_acc": 0.9151999950408936,
+      "test_acc": 0.9182999730110168
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 4,
+      "val_acc": 0.942799985408783,
+      "test_acc": 0.9484000205993652
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 4,
+      "val_acc": 0.9182000160217285,
+      "test_acc": 0.9160000085830688
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 4,
+      "val_acc": 0.909600019454956,
+      "test_acc": 0.9146000146865845
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 4,
+      "val_acc": 0.9222000241279602,
+      "test_acc": 0.9241999983787537
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 4,
+      "val_acc": 0.8948000073432922,
+      "test_acc": 0.9010999798774719
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 4,
+      "val_acc": 0.9440000057220459,
+      "test_acc": 0.9503999948501587
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 4,
+      "val_acc": 0.9610000252723694,
+      "test_acc": 0.9660999774932861
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 4,
+      "val_acc": 0.9625999927520752,
+      "test_acc": 0.963699996471405
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 4,
+      "val_acc": 0.9649999737739563,
+      "test_acc": 0.9677000045776367
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 4,
+      "val_acc": 0.9617999792098999,
+      "test_acc": 0.9632999897003174
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 4,
+      "val_acc": 0.9602000117301941,
+      "test_acc": 0.9641000032424927
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 4,
+      "val_acc": 0.9679999947547913,
+      "test_acc": 0.9682999849319458
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 4,
+      "val_acc": 0.9646000266075134,
+      "test_acc": 0.9706000089645386
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 5,
+      "val_acc": 0.3598000109195709,
+      "test_acc": 0.36649999022483826
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 5,
+      "val_acc": 0.2791999876499176,
+      "test_acc": 0.2858000099658966
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 5,
+      "val_acc": 0.5514000058174133,
+      "test_acc": 0.5583000183105469
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 5,
+      "val_acc": 0.5644000172615051,
+      "test_acc": 0.57669997215271
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 5,
+      "val_acc": 0.54339998960495,
+      "test_acc": 0.5523999929428101
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 5,
+      "val_acc": 0.5910000205039978,
+      "test_acc": 0.6010000109672546
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 5,
+      "val_acc": 0.5925999879837036,
+      "test_acc": 0.5863999724388123
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 5,
+      "val_acc": 0.49000000953674316,
+      "test_acc": 0.4893999993801117
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 5,
+      "val_acc": 0.6850000023841858,
+      "test_acc": 0.6844000220298767
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 5,
+      "val_acc": 0.7059999704360962,
+      "test_acc": 0.713100016117096
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 5,
+      "val_acc": 0.7221999764442444,
+      "test_acc": 0.7242000102996826
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 5,
+      "val_acc": 0.800599992275238,
+      "test_acc": 0.8087999820709229
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 5,
+      "val_acc": 0.7148000001907349,
+      "test_acc": 0.7177000045776367
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 5,
+      "val_acc": 0.8281999826431274,
+      "test_acc": 0.8363000154495239
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 5,
+      "val_acc": 0.8669999837875366,
+      "test_acc": 0.8655999898910522
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 5,
+      "val_acc": 0.8259999752044678,
+      "test_acc": 0.833299994468689
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 5,
+      "val_acc": 0.9114000201225281,
+      "test_acc": 0.9120000004768372
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 5,
+      "val_acc": 0.9441999793052673,
+      "test_acc": 0.9476000070571899
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 5,
+      "val_acc": 0.8799999952316284,
+      "test_acc": 0.8852999806404114
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 5,
+      "val_acc": 0.9143999814987183,
+      "test_acc": 0.9154999852180481
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 5,
+      "val_acc": 0.9241999983787537,
+      "test_acc": 0.9208999872207642
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 5,
+      "val_acc": 0.8906000256538391,
+      "test_acc": 0.895799994468689
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 5,
+      "val_acc": 0.9453999996185303,
+      "test_acc": 0.9480000138282776
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 5,
+      "val_acc": 0.9679999947547913,
+      "test_acc": 0.9664000272750854
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 5,
+      "val_acc": 0.9516000151634216,
+      "test_acc": 0.9544000029563904
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 5,
+      "val_acc": 0.9664000272750854,
+      "test_acc": 0.9686999917030334
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 5,
+      "val_acc": 0.9617999792098999,
+      "test_acc": 0.9621000289916992
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 5,
+      "val_acc": 0.9602000117301941,
+      "test_acc": 0.9621999859809875
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 5,
+      "val_acc": 0.9696000218391418,
+      "test_acc": 0.9710999727249146
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 5,
+      "val_acc": 0.9724000096321106,
+      "test_acc": 0.9713000059127808
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 6,
+      "val_acc": 0.2833999991416931,
+      "test_acc": 0.2849000096321106
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 6,
+      "val_acc": 0.2808000147342682,
+      "test_acc": 0.2854999899864197
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 6,
+      "val_acc": 0.550599992275238,
+      "test_acc": 0.5619000196456909
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 6,
+      "val_acc": 0.5669999718666077,
+      "test_acc": 0.5788000226020813
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 6,
+      "val_acc": 0.5400000214576721,
+      "test_acc": 0.5548999905586243
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 6,
+      "val_acc": 0.6051999926567078,
+      "test_acc": 0.607699990272522
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 6,
+      "val_acc": 0.5049999952316284,
+      "test_acc": 0.5181000232696533
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 6,
+      "val_acc": 0.490200012922287,
+      "test_acc": 0.4844000041484833
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 6,
+      "val_acc": 0.6765999794006348,
+      "test_acc": 0.6830999851226807
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 6,
+      "val_acc": 0.7092000246047974,
+      "test_acc": 0.7052000164985657
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 6,
+      "val_acc": 0.7265999913215637,
+      "test_acc": 0.7188000082969666
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 6,
+      "val_acc": 0.796999990940094,
+      "test_acc": 0.8162000179290771
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 6,
+      "val_acc": 0.8027999997138977,
+      "test_acc": 0.8136000037193298
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 6,
+      "val_acc": 0.8227999806404114,
+      "test_acc": 0.830299973487854
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 6,
+      "val_acc": 0.8619999885559082,
+      "test_acc": 0.8658000230789185
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 6,
+      "val_acc": 0.826200008392334,
+      "test_acc": 0.8281999826431274
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 6,
+      "val_acc": 0.9156000018119812,
+      "test_acc": 0.9199000000953674
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 6,
+      "val_acc": 0.9430000185966492,
+      "test_acc": 0.9442999958992004
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 6,
+      "val_acc": 0.8992000222206116,
+      "test_acc": 0.9028000235557556
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 6,
+      "val_acc": 0.9156000018119812,
+      "test_acc": 0.9150000214576721
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 6,
+      "val_acc": 0.9168000221252441,
+      "test_acc": 0.9185000061988831
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 6,
+      "val_acc": 0.8866000175476074,
+      "test_acc": 0.8953999876976013
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 6,
+      "val_acc": 0.9444000124931335,
+      "test_acc": 0.9495000243186951
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 6,
+      "val_acc": 0.9624000191688538,
+      "test_acc": 0.9656999707221985
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 6,
+      "val_acc": 0.9535999894142151,
+      "test_acc": 0.9549000263214111
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 6,
+      "val_acc": 0.9692000150680542,
+      "test_acc": 0.9706000089645386
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 6,
+      "val_acc": 0.9617999792098999,
+      "test_acc": 0.9649999737739563
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 6,
+      "val_acc": 0.9624000191688538,
+      "test_acc": 0.9624999761581421
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 6,
+      "val_acc": 0.9642000198364258,
+      "test_acc": 0.9678999781608582
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 6,
+      "val_acc": 0.9703999757766724,
+      "test_acc": 0.97079998254776
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 7,
+      "val_acc": 0.25780001282691956,
+      "test_acc": 0.26030001044273376
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 7,
+      "val_acc": 0.2786000072956085,
+      "test_acc": 0.2858000099658966
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 7,
+      "val_acc": 0.5490000247955322,
+      "test_acc": 0.5608000159263611
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 7,
+      "val_acc": 0.5666000247001648,
+      "test_acc": 0.5791000127792358
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 7,
+      "val_acc": 0.5411999821662903,
+      "test_acc": 0.5521000027656555
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 7,
+      "val_acc": 0.6589999794960022,
+      "test_acc": 0.6704000234603882
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 7,
+      "val_acc": 0.5983999967575073,
+      "test_acc": 0.5996999740600586
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 7,
+      "val_acc": 0.492000013589859,
+      "test_acc": 0.4927000105381012
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 7,
+      "val_acc": 0.6772000193595886,
+      "test_acc": 0.6819000244140625
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 7,
+      "val_acc": 0.7089999914169312,
+      "test_acc": 0.7092000246047974
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 7,
+      "val_acc": 0.7139999866485596,
+      "test_acc": 0.722599983215332
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 7,
+      "val_acc": 0.8148000240325928,
+      "test_acc": 0.815500020980835
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 7,
+      "val_acc": 0.7850000262260437,
+      "test_acc": 0.795199990272522
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 7,
+      "val_acc": 0.826200008392334,
+      "test_acc": 0.8288000226020813
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 7,
+      "val_acc": 0.8651999831199646,
+      "test_acc": 0.8697999715805054
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 7,
+      "val_acc": 0.8313999772071838,
+      "test_acc": 0.8317000269889832
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 7,
+      "val_acc": 0.902999997138977,
+      "test_acc": 0.9108999967575073
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 7,
+      "val_acc": 0.9369999766349792,
+      "test_acc": 0.9426000118255615
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 7,
+      "val_acc": 0.8863999843597412,
+      "test_acc": 0.8824999928474426
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 7,
+      "val_acc": 0.9156000018119812,
+      "test_acc": 0.9190999865531921
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 7,
+      "val_acc": 0.9193999767303467,
+      "test_acc": 0.9175000190734863
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 7,
+      "val_acc": 0.8898000121116638,
+      "test_acc": 0.8912000060081482
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 7,
+      "val_acc": 0.946399986743927,
+      "test_acc": 0.9491000175476074
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 7,
+      "val_acc": 0.9670000076293945,
+      "test_acc": 0.9672999978065491
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 7,
+      "val_acc": 0.9593999981880188,
+      "test_acc": 0.9560999870300293
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 7,
+      "val_acc": 0.9635999798774719,
+      "test_acc": 0.9700000286102295
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 7,
+      "val_acc": 0.9602000117301941,
+      "test_acc": 0.965499997138977
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 7,
+      "val_acc": 0.9606000185012817,
+      "test_acc": 0.9642999768257141
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 7,
+      "val_acc": 0.9649999737739563,
+      "test_acc": 0.9696000218391418
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 7,
+      "val_acc": 0.9710000157356262,
+      "test_acc": 0.9713000059127808
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 8,
+      "val_acc": 0.42340001463890076,
+      "test_acc": 0.4138999879360199
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 8,
+      "val_acc": 0.27399998903274536,
+      "test_acc": 0.28529998660087585
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 8,
+      "val_acc": 0.5447999835014343,
+      "test_acc": 0.5586000084877014
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 8,
+      "val_acc": 0.5636000037193298,
+      "test_acc": 0.5756999850273132
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 8,
+      "val_acc": 0.5455999970436096,
+      "test_acc": 0.555400013923645
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 8,
+      "val_acc": 0.5649999976158142,
+      "test_acc": 0.5680000185966492
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 8,
+      "val_acc": 0.4729999899864197,
+      "test_acc": 0.486299991607666
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 8,
+      "val_acc": 0.48660001158714294,
+      "test_acc": 0.4869000017642975
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 8,
+      "val_acc": 0.675000011920929,
+      "test_acc": 0.6757000088691711
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 8,
+      "val_acc": 0.7035999894142151,
+      "test_acc": 0.7064999938011169
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 8,
+      "val_acc": 0.7184000015258789,
+      "test_acc": 0.7240999937057495
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 8,
+      "val_acc": 0.7857999801635742,
+      "test_acc": 0.7843000292778015
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 8,
+      "val_acc": 0.7027999758720398,
+      "test_acc": 0.7039999961853027
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 8,
+      "val_acc": 0.8277999758720398,
+      "test_acc": 0.8377000093460083
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 8,
+      "val_acc": 0.8659999966621399,
+      "test_acc": 0.8698999881744385
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 8,
+      "val_acc": 0.8248000144958496,
+      "test_acc": 0.8300999999046326
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 8,
+      "val_acc": 0.9092000126838684,
+      "test_acc": 0.9136999845504761
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 8,
+      "val_acc": 0.9398000240325928,
+      "test_acc": 0.9437999725341797
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 8,
+      "val_acc": 0.8935999870300293,
+      "test_acc": 0.8920999765396118
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 8,
+      "val_acc": 0.9129999876022339,
+      "test_acc": 0.9157000184059143
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 8,
+      "val_acc": 0.9197999835014343,
+      "test_acc": 0.9225000143051147
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 8,
+      "val_acc": 0.8942000269889832,
+      "test_acc": 0.8920000195503235
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 8,
+      "val_acc": 0.944599986076355,
+      "test_acc": 0.9495999813079834
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 8,
+      "val_acc": 0.9646000266075134,
+      "test_acc": 0.9639000296592712
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 8,
+      "val_acc": 0.9585999846458435,
+      "test_acc": 0.9595999717712402
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 8,
+      "val_acc": 0.9667999744415283,
+      "test_acc": 0.9684000015258789
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 8,
+      "val_acc": 0.9588000178337097,
+      "test_acc": 0.9610999822616577
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 8,
+      "val_acc": 0.9602000117301941,
+      "test_acc": 0.9627000093460083
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 8,
+      "val_acc": 0.9649999737739563,
+      "test_acc": 0.9642000198364258
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 8,
+      "val_acc": 0.9692000150680542,
+      "test_acc": 0.9718000292778015
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 9,
+      "val_acc": 0.36320000886917114,
+      "test_acc": 0.3610999882221222
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 9,
+      "val_acc": 0.27639999985694885,
+      "test_acc": 0.28600001335144043
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 9,
+      "val_acc": 0.5440000295639038,
+      "test_acc": 0.5569999814033508
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 9,
+      "val_acc": 0.5651999711990356,
+      "test_acc": 0.5764999985694885
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 9,
+      "val_acc": 0.5365999937057495,
+      "test_acc": 0.5559999942779541
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 9,
+      "val_acc": 0.642799973487854,
+      "test_acc": 0.6504999995231628
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 9,
+      "val_acc": 0.5202000141143799,
+      "test_acc": 0.5364000201225281
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 9,
+      "val_acc": 0.490200012922287,
+      "test_acc": 0.4900999963283539
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 9,
+      "val_acc": 0.6747999787330627,
+      "test_acc": 0.6775000095367432
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 9,
+      "val_acc": 0.7088000178337097,
+      "test_acc": 0.707099974155426
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 9,
+      "val_acc": 0.7174000144004822,
+      "test_acc": 0.7242000102996826
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 9,
+      "val_acc": 0.8140000104904175,
+      "test_acc": 0.819599986076355
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 9,
+      "val_acc": 0.7947999835014343,
+      "test_acc": 0.7957000136375427
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 9,
+      "val_acc": 0.8234000205993652,
+      "test_acc": 0.8300999999046326
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 9,
+      "val_acc": 0.8618000149726868,
+      "test_acc": 0.8665000200271606
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 9,
+      "val_acc": 0.8320000171661377,
+      "test_acc": 0.8335000276565552
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 9,
+      "val_acc": 0.9132000207901001,
+      "test_acc": 0.9172999858856201
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 9,
+      "val_acc": 0.9419999718666077,
+      "test_acc": 0.944599986076355
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 9,
+      "val_acc": 0.8917999863624573,
+      "test_acc": 0.8930000066757202
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 9,
+      "val_acc": 0.9121999740600586,
+      "test_acc": 0.9150000214576721
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 9,
+      "val_acc": 0.9190000295639038,
+      "test_acc": 0.9193999767303467
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 9,
+      "val_acc": 0.8934000134468079,
+      "test_acc": 0.8942000269889832
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 9,
+      "val_acc": 0.9477999806404114,
+      "test_acc": 0.9538000226020813
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 9,
+      "val_acc": 0.9646000266075134,
+      "test_acc": 0.9660999774932861
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 9,
+      "val_acc": 0.9611999988555908,
+      "test_acc": 0.9629999995231628
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 9,
+      "val_acc": 0.9649999737739563,
+      "test_acc": 0.9713000059127808
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 9,
+      "val_acc": 0.9625999927520752,
+      "test_acc": 0.9634000062942505
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 9,
+      "val_acc": 0.9621999859809875,
+      "test_acc": 0.9589999914169312
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 9,
+      "val_acc": 0.967199981212616,
+      "test_acc": 0.9707000255584717
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 9,
+      "val_acc": 0.9679999947547913,
+      "test_acc": 0.9704999923706055
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 10,
+      "val_acc": 0.4334000051021576,
+      "test_acc": 0.4300000071525574
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 10,
+      "val_acc": 0.27799999713897705,
+      "test_acc": 0.2842999994754791
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 10,
+      "val_acc": 0.5532000064849854,
+      "test_acc": 0.5608000159263611
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 10,
+      "val_acc": 0.5649999976158142,
+      "test_acc": 0.5712000131607056
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 10,
+      "val_acc": 0.5388000011444092,
+      "test_acc": 0.5533000230789185
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 10,
+      "val_acc": 0.6173999905586243,
+      "test_acc": 0.6351000070571899
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 10,
+      "val_acc": 0.4323999881744385,
+      "test_acc": 0.43860000371932983
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 10,
+      "val_acc": 0.49000000953674316,
+      "test_acc": 0.48899999260902405
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 10,
+      "val_acc": 0.6679999828338623,
+      "test_acc": 0.6761000156402588
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 10,
+      "val_acc": 0.7067999839782715,
+      "test_acc": 0.7098000049591064
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 10,
+      "val_acc": 0.722599983215332,
+      "test_acc": 0.7224000096321106
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 10,
+      "val_acc": 0.7965999841690063,
+      "test_acc": 0.8004999756813049
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 10,
+      "val_acc": 0.7307999730110168,
+      "test_acc": 0.7444000244140625
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 10,
+      "val_acc": 0.817799985408783,
+      "test_acc": 0.8296999931335449
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 10,
+      "val_acc": 0.8633999824523926,
+      "test_acc": 0.8671000003814697
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 10,
+      "val_acc": 0.8312000036239624,
+      "test_acc": 0.8300999999046326
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 10,
+      "val_acc": 0.9101999998092651,
+      "test_acc": 0.9114999771118164
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 10,
+      "val_acc": 0.9391999840736389,
+      "test_acc": 0.9467999935150146
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 10,
+      "val_acc": 0.8974000215530396,
+      "test_acc": 0.8996999859809875
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 10,
+      "val_acc": 0.9128000140190125,
+      "test_acc": 0.9157000184059143
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 10,
+      "val_acc": 0.9200000166893005,
+      "test_acc": 0.9221000075340271
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 10,
+      "val_acc": 0.8960000276565552,
+      "test_acc": 0.8928999900817871
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 10,
+      "val_acc": 0.944599986076355,
+      "test_acc": 0.9502000212669373
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 10,
+      "val_acc": 0.9648000001907349,
+      "test_acc": 0.9652000069618225
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 10,
+      "val_acc": 0.9538000226020813,
+      "test_acc": 0.9570000171661377
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 10,
+      "val_acc": 0.968999981880188,
+      "test_acc": 0.9668999910354614
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 10,
+      "val_acc": 0.9634000062942505,
+      "test_acc": 0.9639000296592712
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 10,
+      "val_acc": 0.9577999711036682,
+      "test_acc": 0.9624000191688538
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 10,
+      "val_acc": 0.9657999873161316,
+      "test_acc": 0.968999981880188
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 10,
+      "val_acc": 0.9684000015258789,
+      "test_acc": 0.9728999733924866
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 11,
+      "val_acc": 0.3837999999523163,
+      "test_acc": 0.3833000063896179
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 11,
+      "val_acc": 0.27459999918937683,
+      "test_acc": 0.28540000319480896
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 11,
+      "val_acc": 0.5450000166893005,
+      "test_acc": 0.5590999722480774
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 11,
+      "val_acc": 0.5546000003814697,
+      "test_acc": 0.5698999762535095
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 11,
+      "val_acc": 0.54339998960495,
+      "test_acc": 0.5551999807357788
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 11,
+      "val_acc": 0.6417999863624573,
+      "test_acc": 0.6588000059127808
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 11,
+      "val_acc": 0.4986000061035156,
+      "test_acc": 0.4975999891757965
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 11,
+      "val_acc": 0.48339998722076416,
+      "test_acc": 0.48969998955726624
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 11,
+      "val_acc": 0.6741999983787537,
+      "test_acc": 0.6800000071525574
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 11,
+      "val_acc": 0.7024000287055969,
+      "test_acc": 0.705299973487854
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 11,
+      "val_acc": 0.715399980545044,
+      "test_acc": 0.7196999788284302
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 11,
+      "val_acc": 0.8357999920845032,
+      "test_acc": 0.8514000177383423
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 11,
+      "val_acc": 0.7631999850273132,
+      "test_acc": 0.7752000093460083
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 11,
+      "val_acc": 0.8199999928474426,
+      "test_acc": 0.8294000029563904
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 11,
+      "val_acc": 0.8611999750137329,
+      "test_acc": 0.8671000003814697
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 11,
+      "val_acc": 0.8256000280380249,
+      "test_acc": 0.8292999863624573
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 11,
+      "val_acc": 0.9034000039100647,
+      "test_acc": 0.9146000146865845
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 11,
+      "val_acc": 0.9423999786376953,
+      "test_acc": 0.9501000046730042
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 11,
+      "val_acc": 0.9046000242233276,
+      "test_acc": 0.9110999703407288
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 11,
+      "val_acc": 0.9146000146865845,
+      "test_acc": 0.9138000011444092
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 11,
+      "val_acc": 0.9210000038146973,
+      "test_acc": 0.920199990272522
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 11,
+      "val_acc": 0.8925999999046326,
+      "test_acc": 0.8916000127792358
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 11,
+      "val_acc": 0.9423999786376953,
+      "test_acc": 0.9506000280380249
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 11,
+      "val_acc": 0.965399980545044,
+      "test_acc": 0.9678999781608582
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 11,
+      "val_acc": 0.9585999846458435,
+      "test_acc": 0.9617999792098999
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 11,
+      "val_acc": 0.9688000082969666,
+      "test_acc": 0.97079998254776
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 11,
+      "val_acc": 0.9643999934196472,
+      "test_acc": 0.9643999934196472
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 11,
+      "val_acc": 0.9638000130653381,
+      "test_acc": 0.9661999940872192
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 11,
+      "val_acc": 0.9657999873161316,
+      "test_acc": 0.9714000225067139
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 11,
+      "val_acc": 0.9700000286102295,
+      "test_acc": 0.9717000126838684
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 12,
+      "val_acc": 0.33959999680519104,
+      "test_acc": 0.35519999265670776
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 12,
+      "val_acc": 0.2802000045776367,
+      "test_acc": 0.2865000069141388
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 12,
+      "val_acc": 0.550599992275238,
+      "test_acc": 0.5602999925613403
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 12,
+      "val_acc": 0.5622000098228455,
+      "test_acc": 0.5759000182151794
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 12,
+      "val_acc": 0.5440000295639038,
+      "test_acc": 0.5551999807357788
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 12,
+      "val_acc": 0.6295999884605408,
+      "test_acc": 0.6269000172615051
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 12,
+      "val_acc": 0.4991999864578247,
+      "test_acc": 0.5002999901771545
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 12,
+      "val_acc": 0.48739999532699585,
+      "test_acc": 0.48899999260902405
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 12,
+      "val_acc": 0.6808000206947327,
+      "test_acc": 0.6866000294685364
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 12,
+      "val_acc": 0.7070000171661377,
+      "test_acc": 0.708899974822998
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 12,
+      "val_acc": 0.7188000082969666,
+      "test_acc": 0.7264999747276306
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 12,
+      "val_acc": 0.8227999806404114,
+      "test_acc": 0.8251000046730042
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 12,
+      "val_acc": 0.7405999898910522,
+      "test_acc": 0.7387999892234802
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 12,
+      "val_acc": 0.8194000124931335,
+      "test_acc": 0.8327000141143799
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 12,
+      "val_acc": 0.8664000034332275,
+      "test_acc": 0.8684999942779541
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 12,
+      "val_acc": 0.828000009059906,
+      "test_acc": 0.8288999795913696
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 12,
+      "val_acc": 0.9136000275611877,
+      "test_acc": 0.9157999753952026
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 12,
+      "val_acc": 0.9399999976158142,
+      "test_acc": 0.9442999958992004
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 12,
+      "val_acc": 0.8551999926567078,
+      "test_acc": 0.8589000105857849
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 12,
+      "val_acc": 0.9168000221252441,
+      "test_acc": 0.9171000123023987
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 12,
+      "val_acc": 0.91839998960495,
+      "test_acc": 0.9190999865531921
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 12,
+      "val_acc": 0.8907999992370605,
+      "test_acc": 0.8978999853134155
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 12,
+      "val_acc": 0.9455999732017517,
+      "test_acc": 0.9510999917984009
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 12,
+      "val_acc": 0.9634000062942505,
+      "test_acc": 0.9624000191688538
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 12,
+      "val_acc": 0.9606000185012817,
+      "test_acc": 0.9621000289916992
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 12,
+      "val_acc": 0.9679999947547913,
+      "test_acc": 0.9717000126838684
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 12,
+      "val_acc": 0.9603999853134155,
+      "test_acc": 0.961899995803833
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 12,
+      "val_acc": 0.9607999920845032,
+      "test_acc": 0.9629999995231628
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 12,
+      "val_acc": 0.9634000062942505,
+      "test_acc": 0.970300018787384
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 12,
+      "val_acc": 0.9693999886512756,
+      "test_acc": 0.9735000133514404
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 13,
+      "val_acc": 0.28139999508857727,
+      "test_acc": 0.28619998693466187
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 13,
+      "val_acc": 0.2768000066280365,
+      "test_acc": 0.28209999203681946
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 13,
+      "val_acc": 0.5522000193595886,
+      "test_acc": 0.5620999932289124
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 13,
+      "val_acc": 0.5604000091552734,
+      "test_acc": 0.574999988079071
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 13,
+      "val_acc": 0.5388000011444092,
+      "test_acc": 0.5526000261306763
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 13,
+      "val_acc": 0.6777999997138977,
+      "test_acc": 0.6818000078201294
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 13,
+      "val_acc": 0.4636000096797943,
+      "test_acc": 0.4546000063419342
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 13,
+      "val_acc": 0.49219998717308044,
+      "test_acc": 0.4893999993801117
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 13,
+      "val_acc": 0.6790000200271606,
+      "test_acc": 0.6794999837875366
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 13,
+      "val_acc": 0.7124000191688538,
+      "test_acc": 0.71670001745224
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 13,
+      "val_acc": 0.7175999879837036,
+      "test_acc": 0.7247999906539917
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 13,
+      "val_acc": 0.8109999895095825,
+      "test_acc": 0.817799985408783
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 13,
+      "val_acc": 0.760200023651123,
+      "test_acc": 0.7709000110626221
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 13,
+      "val_acc": 0.8241999745368958,
+      "test_acc": 0.8324000239372253
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 13,
+      "val_acc": 0.8605999946594238,
+      "test_acc": 0.8694000244140625
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 13,
+      "val_acc": 0.8309999704360962,
+      "test_acc": 0.8325999975204468
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 13,
+      "val_acc": 0.9101999998092651,
+      "test_acc": 0.9153000116348267
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 13,
+      "val_acc": 0.9401999711990356,
+      "test_acc": 0.9452000260353088
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 13,
+      "val_acc": 0.8820000290870667,
+      "test_acc": 0.8877999782562256
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 13,
+      "val_acc": 0.9128000140190125,
+      "test_acc": 0.9146999716758728
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 13,
+      "val_acc": 0.9210000038146973,
+      "test_acc": 0.9228000044822693
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 13,
+      "val_acc": 0.8913999795913696,
+      "test_acc": 0.8942999839782715
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 13,
+      "val_acc": 0.9444000124931335,
+      "test_acc": 0.9506000280380249
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 13,
+      "val_acc": 0.9652000069618225,
+      "test_acc": 0.9656999707221985
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 13,
+      "val_acc": 0.9592000246047974,
+      "test_acc": 0.9569000005722046
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 13,
+      "val_acc": 0.9685999751091003,
+      "test_acc": 0.9713000059127808
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 13,
+      "val_acc": 0.9620000123977661,
+      "test_acc": 0.9639000296592712
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 13,
+      "val_acc": 0.9598000049591064,
+      "test_acc": 0.9635999798774719
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 13,
+      "val_acc": 0.9656000137329102,
+      "test_acc": 0.9708999991416931
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 13,
+      "val_acc": 0.9700000286102295,
+      "test_acc": 0.9710999727249146
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 14,
+      "val_acc": 0.33820000290870667,
+      "test_acc": 0.3287000060081482
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 14,
+      "val_acc": 0.2752000093460083,
+      "test_acc": 0.28040000796318054
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 14,
+      "val_acc": 0.5523999929428101,
+      "test_acc": 0.5608000159263611
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 14,
+      "val_acc": 0.5680000185966492,
+      "test_acc": 0.5759999752044678
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 14,
+      "val_acc": 0.5418000221252441,
+      "test_acc": 0.5562000274658203
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 14,
+      "val_acc": 0.6531999707221985,
+      "test_acc": 0.6585999727249146
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 14,
+      "val_acc": 0.6001999974250793,
+      "test_acc": 0.5889999866485596
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 14,
+      "val_acc": 0.4885999858379364,
+      "test_acc": 0.4878000020980835
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 14,
+      "val_acc": 0.675599992275238,
+      "test_acc": 0.6796000003814697
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 14,
+      "val_acc": 0.7098000049591064,
+      "test_acc": 0.7092999815940857
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 14,
+      "val_acc": 0.7170000076293945,
+      "test_acc": 0.7315000295639038
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 14,
+      "val_acc": 0.8095999956130981,
+      "test_acc": 0.8163999915122986
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 14,
+      "val_acc": 0.7662000060081482,
+      "test_acc": 0.7771000266075134
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 14,
+      "val_acc": 0.824999988079071,
+      "test_acc": 0.8284000158309937
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 14,
+      "val_acc": 0.8622000217437744,
+      "test_acc": 0.8652999997138977
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 14,
+      "val_acc": 0.8335999846458435,
+      "test_acc": 0.8313999772071838
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 14,
+      "val_acc": 0.9097999930381775,
+      "test_acc": 0.9161999821662903
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 14,
+      "val_acc": 0.9398000240325928,
+      "test_acc": 0.946399986743927
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 14,
+      "val_acc": 0.8736000061035156,
+      "test_acc": 0.8870000243186951
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 14,
+      "val_acc": 0.9174000024795532,
+      "test_acc": 0.9154999852180481
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 14,
+      "val_acc": 0.9146000146865845,
+      "test_acc": 0.9186999797821045
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 14,
+      "val_acc": 0.8920000195503235,
+      "test_acc": 0.8917999863624573
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 14,
+      "val_acc": 0.9472000002861023,
+      "test_acc": 0.9523000121116638
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 14,
+      "val_acc": 0.9649999737739563,
+      "test_acc": 0.9650999903678894
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 14,
+      "val_acc": 0.9559999704360962,
+      "test_acc": 0.9624999761581421
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 14,
+      "val_acc": 0.9697999954223633,
+      "test_acc": 0.9714999794960022
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 14,
+      "val_acc": 0.9606000185012817,
+      "test_acc": 0.9625999927520752
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 14,
+      "val_acc": 0.9610000252723694,
+      "test_acc": 0.9628000259399414
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 14,
+      "val_acc": 0.9679999947547913,
+      "test_acc": 0.9685999751091003
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 14,
+      "val_acc": 0.972000002861023,
+      "test_acc": 0.9704999923706055
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 15,
+      "val_acc": 0.4318000078201294,
+      "test_acc": 0.4490000009536743
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 15,
+      "val_acc": 0.27959999442100525,
+      "test_acc": 0.2854999899864197
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 15,
+      "val_acc": 0.5479999780654907,
+      "test_acc": 0.5638999938964844
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 15,
+      "val_acc": 0.5633999705314636,
+      "test_acc": 0.5759000182151794
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 15,
+      "val_acc": 0.5368000268936157,
+      "test_acc": 0.5482000112533569
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 15,
+      "val_acc": 0.6043999791145325,
+      "test_acc": 0.616599977016449
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 15,
+      "val_acc": 0.573199987411499,
+      "test_acc": 0.5939000248908997
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 15,
+      "val_acc": 0.48539999127388,
+      "test_acc": 0.4884999990463257
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 15,
+      "val_acc": 0.6754000186920166,
+      "test_acc": 0.6844000220298767
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 15,
+      "val_acc": 0.7002000212669373,
+      "test_acc": 0.7089999914169312
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 15,
+      "val_acc": 0.7215999960899353,
+      "test_acc": 0.7226999998092651
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 15,
+      "val_acc": 0.8240000009536743,
+      "test_acc": 0.8360000252723694
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 15,
+      "val_acc": 0.7671999931335449,
+      "test_acc": 0.7757999897003174
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 15,
+      "val_acc": 0.8253999948501587,
+      "test_acc": 0.8320000171661377
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 15,
+      "val_acc": 0.8619999885559082,
+      "test_acc": 0.8669000267982483
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 15,
+      "val_acc": 0.8271999955177307,
+      "test_acc": 0.8319000005722046
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 15,
+      "val_acc": 0.9082000255584717,
+      "test_acc": 0.9108999967575073
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 15,
+      "val_acc": 0.9416000247001648,
+      "test_acc": 0.9480999708175659
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 15,
+      "val_acc": 0.900600016117096,
+      "test_acc": 0.9071000218391418
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 15,
+      "val_acc": 0.9136000275611877,
+      "test_acc": 0.9178000092506409
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 15,
+      "val_acc": 0.9160000085830688,
+      "test_acc": 0.9200000166893005
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 15,
+      "val_acc": 0.8931999802589417,
+      "test_acc": 0.8981999754905701
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 15,
+      "val_acc": 0.9453999996185303,
+      "test_acc": 0.9528999924659729
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 15,
+      "val_acc": 0.9610000252723694,
+      "test_acc": 0.9667999744415283
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 15,
+      "val_acc": 0.9394000172615051,
+      "test_acc": 0.9469000101089478
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 15,
+      "val_acc": 0.968999981880188,
+      "test_acc": 0.9696000218391418
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 15,
+      "val_acc": 0.9610000252723694,
+      "test_acc": 0.9638000130653381
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 15,
+      "val_acc": 0.9646000266075134,
+      "test_acc": 0.9642000198364258
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 15,
+      "val_acc": 0.9649999737739563,
+      "test_acc": 0.9726999998092651
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 15,
+      "val_acc": 0.9693999886512756,
+      "test_acc": 0.9729999899864197
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 16,
+      "val_acc": 0.326200008392334,
+      "test_acc": 0.35179999470710754
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 16,
+      "val_acc": 0.2773999869823456,
+      "test_acc": 0.2879999876022339
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 16,
+      "val_acc": 0.5447999835014343,
+      "test_acc": 0.5615000128746033
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 16,
+      "val_acc": 0.5613999962806702,
+      "test_acc": 0.5691999793052673
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 16,
+      "val_acc": 0.5396000146865845,
+      "test_acc": 0.551800012588501
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 16,
+      "val_acc": 0.6326000094413757,
+      "test_acc": 0.6424000263214111
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 16,
+      "val_acc": 0.42820000648498535,
+      "test_acc": 0.4336000084877014
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 16,
+      "val_acc": 0.4860000014305115,
+      "test_acc": 0.4921000003814697
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 16,
+      "val_acc": 0.680400013923645,
+      "test_acc": 0.6798999905586243
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 16,
+      "val_acc": 0.7074000239372253,
+      "test_acc": 0.7064999938011169
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 16,
+      "val_acc": 0.7179999947547913,
+      "test_acc": 0.7210999727249146
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 16,
+      "val_acc": 0.8163999915122986,
+      "test_acc": 0.8180000185966492
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 16,
+      "val_acc": 0.7361999750137329,
+      "test_acc": 0.7472000122070312
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 16,
+      "val_acc": 0.8202000260353088,
+      "test_acc": 0.8313000202178955
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 16,
+      "val_acc": 0.8615999817848206,
+      "test_acc": 0.8655999898910522
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 16,
+      "val_acc": 0.8263999819755554,
+      "test_acc": 0.8306999802589417
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 16,
+      "val_acc": 0.9133999943733215,
+      "test_acc": 0.916100025177002
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 16,
+      "val_acc": 0.9401999711990356,
+      "test_acc": 0.9451000094413757
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 16,
+      "val_acc": 0.9225999712944031,
+      "test_acc": 0.9222000241279602
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 16,
+      "val_acc": 0.9065999984741211,
+      "test_acc": 0.9122999906539917
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 16,
+      "val_acc": 0.9115999937057495,
+      "test_acc": 0.9154000282287598
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 16,
+      "val_acc": 0.8956000208854675,
+      "test_acc": 0.8964999914169312
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 16,
+      "val_acc": 0.9435999989509583,
+      "test_acc": 0.9496999979019165
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 16,
+      "val_acc": 0.9625999927520752,
+      "test_acc": 0.9660999774932861
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 16,
+      "val_acc": 0.9524000287055969,
+      "test_acc": 0.9542999863624573
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 16,
+      "val_acc": 0.9660000205039978,
+      "test_acc": 0.9668999910354614
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 16,
+      "val_acc": 0.9588000178337097,
+      "test_acc": 0.9627000093460083
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 16,
+      "val_acc": 0.9593999981880188,
+      "test_acc": 0.9625999927520752
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 16,
+      "val_acc": 0.9684000015258789,
+      "test_acc": 0.9682999849319458
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 16,
+      "val_acc": 0.9710000157356262,
+      "test_acc": 0.972599983215332
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 17,
+      "val_acc": 0.3328000009059906,
+      "test_acc": 0.32910001277923584
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 17,
+      "val_acc": 0.2750000059604645,
+      "test_acc": 0.2833999991416931
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 17,
+      "val_acc": 0.5460000038146973,
+      "test_acc": 0.5601000189781189
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 17,
+      "val_acc": 0.5580000281333923,
+      "test_acc": 0.5717999935150146
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 17,
+      "val_acc": 0.5419999957084656,
+      "test_acc": 0.5537999868392944
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 17,
+      "val_acc": 0.6338000297546387,
+      "test_acc": 0.6425999999046326
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 17,
+      "val_acc": 0.5576000213623047,
+      "test_acc": 0.550599992275238
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 17,
+      "val_acc": 0.4864000082015991,
+      "test_acc": 0.489300012588501
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 17,
+      "val_acc": 0.6765999794006348,
+      "test_acc": 0.6800000071525574
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 17,
+      "val_acc": 0.7049999833106995,
+      "test_acc": 0.7103000283241272
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 17,
+      "val_acc": 0.7146000266075134,
+      "test_acc": 0.7240999937057495
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 17,
+      "val_acc": 0.817799985408783,
+      "test_acc": 0.8270000219345093
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 17,
+      "val_acc": 0.6565999984741211,
+      "test_acc": 0.6658999919891357
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 17,
+      "val_acc": 0.8289999961853027,
+      "test_acc": 0.8331999778747559
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 17,
+      "val_acc": 0.8661999702453613,
+      "test_acc": 0.8672999739646912
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 17,
+      "val_acc": 0.8327999711036682,
+      "test_acc": 0.8269000053405762
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 17,
+      "val_acc": 0.9168000221252441,
+      "test_acc": 0.9158999919891357
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 17,
+      "val_acc": 0.9453999996185303,
+      "test_acc": 0.949400007724762
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 17,
+      "val_acc": 0.890999972820282,
+      "test_acc": 0.8871999979019165
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 17,
+      "val_acc": 0.9154000282287598,
+      "test_acc": 0.9126999974250793
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 17,
+      "val_acc": 0.9211999773979187,
+      "test_acc": 0.9222999811172485
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 17,
+      "val_acc": 0.8898000121116638,
+      "test_acc": 0.8896999955177307
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 17,
+      "val_acc": 0.946399986743927,
+      "test_acc": 0.949999988079071
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 17,
+      "val_acc": 0.9629999995231628,
+      "test_acc": 0.9642000198364258
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 17,
+      "val_acc": 0.9563999772071838,
+      "test_acc": 0.9564999938011169
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 17,
+      "val_acc": 0.9649999737739563,
+      "test_acc": 0.968500018119812
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 17,
+      "val_acc": 0.9592000246047974,
+      "test_acc": 0.9634000062942505
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 17,
+      "val_acc": 0.9549999833106995,
+      "test_acc": 0.9575999975204468
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 17,
+      "val_acc": 0.9642000198364258,
+      "test_acc": 0.9674000144004822
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 17,
+      "val_acc": 0.9729999899864197,
+      "test_acc": 0.9711999893188477
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 18,
+      "val_acc": 0.3869999945163727,
+      "test_acc": 0.40860000252723694
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 18,
+      "val_acc": 0.274399995803833,
+      "test_acc": 0.2856999933719635
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 18,
+      "val_acc": 0.5461999773979187,
+      "test_acc": 0.5601999759674072
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 18,
+      "val_acc": 0.5623999834060669,
+      "test_acc": 0.5746999979019165
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 18,
+      "val_acc": 0.5374000072479248,
+      "test_acc": 0.5525000095367432
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 18,
+      "val_acc": 0.5680000185966492,
+      "test_acc": 0.5791000127792358
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 18,
+      "val_acc": 0.48080000281333923,
+      "test_acc": 0.4968999922275543
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 18,
+      "val_acc": 0.48500001430511475,
+      "test_acc": 0.4896000027656555
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 18,
+      "val_acc": 0.6696000099182129,
+      "test_acc": 0.6783000230789185
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 18,
+      "val_acc": 0.7071999907493591,
+      "test_acc": 0.7089999914169312
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 18,
+      "val_acc": 0.7148000001907349,
+      "test_acc": 0.7243000268936157
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 18,
+      "val_acc": 0.8309999704360962,
+      "test_acc": 0.8359000086784363
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 18,
+      "val_acc": 0.803600013256073,
+      "test_acc": 0.8065999746322632
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 18,
+      "val_acc": 0.8185999989509583,
+      "test_acc": 0.8345999717712402
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 18,
+      "val_acc": 0.8575999736785889,
+      "test_acc": 0.8657000064849854
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 18,
+      "val_acc": 0.8306000232696533,
+      "test_acc": 0.8299999833106995
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 18,
+      "val_acc": 0.9114000201225281,
+      "test_acc": 0.9171000123023987
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 18,
+      "val_acc": 0.9453999996185303,
+      "test_acc": 0.9445000290870667
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 18,
+      "val_acc": 0.8626000285148621,
+      "test_acc": 0.8587999939918518
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 18,
+      "val_acc": 0.9124000072479248,
+      "test_acc": 0.9151999950408936
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 18,
+      "val_acc": 0.9215999841690063,
+      "test_acc": 0.921500027179718
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 18,
+      "val_acc": 0.8930000066757202,
+      "test_acc": 0.8960999846458435
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 18,
+      "val_acc": 0.9480000138282776,
+      "test_acc": 0.9519000053405762
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 18,
+      "val_acc": 0.9648000001907349,
+      "test_acc": 0.9659000039100647
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 18,
+      "val_acc": 0.9458000063896179,
+      "test_acc": 0.9473999738693237
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 18,
+      "val_acc": 0.9670000076293945,
+      "test_acc": 0.9693999886512756
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 18,
+      "val_acc": 0.9611999988555908,
+      "test_acc": 0.9624000191688538
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 18,
+      "val_acc": 0.9588000178337097,
+      "test_acc": 0.9634000062942505
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 18,
+      "val_acc": 0.965399980545044,
+      "test_acc": 0.9678000211715698
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 18,
+      "val_acc": 0.9711999893188477,
+      "test_acc": 0.972599983215332
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 19,
+      "val_acc": 0.43619999289512634,
+      "test_acc": 0.44190001487731934
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 19,
+      "val_acc": 0.2777999937534332,
+      "test_acc": 0.28450000286102295
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 19,
+      "val_acc": 0.5386000275611877,
+      "test_acc": 0.5623999834060669
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 19,
+      "val_acc": 0.5662000179290771,
+      "test_acc": 0.5781000256538391
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 19,
+      "val_acc": 0.5442000031471252,
+      "test_acc": 0.5577999949455261
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "k": 8,
+      "seed": 19,
+      "val_acc": 0.6480000019073486,
+      "test_acc": 0.6656000018119812
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 19,
+      "val_acc": 0.3467999994754791,
+      "test_acc": 0.3490999937057495
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 19,
+      "val_acc": 0.4869999885559082,
+      "test_acc": 0.4887999892234802
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 19,
+      "val_acc": 0.6827999949455261,
+      "test_acc": 0.6841999888420105
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 19,
+      "val_acc": 0.7039999961853027,
+      "test_acc": 0.7088000178337097
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 19,
+      "val_acc": 0.7125999927520752,
+      "test_acc": 0.7178000211715698
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "k": 16,
+      "seed": 19,
+      "val_acc": 0.8187999725341797,
+      "test_acc": 0.817799985408783
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 19,
+      "val_acc": 0.7720000147819519,
+      "test_acc": 0.7756999731063843
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 19,
+      "val_acc": 0.8241999745368958,
+      "test_acc": 0.8274999856948853
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 19,
+      "val_acc": 0.8604000210762024,
+      "test_acc": 0.8680999875068665
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 19,
+      "val_acc": 0.8294000029563904,
+      "test_acc": 0.832099974155426
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 19,
+      "val_acc": 0.9052000045776367,
+      "test_acc": 0.9090999960899353
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "k": 39,
+      "seed": 19,
+      "val_acc": 0.9369999766349792,
+      "test_acc": 0.9455999732017517
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 19,
+      "val_acc": 0.8795999884605408,
+      "test_acc": 0.8873000144958496
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 19,
+      "val_acc": 0.9129999876022339,
+      "test_acc": 0.9146999716758728
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 19,
+      "val_acc": 0.920799970626831,
+      "test_acc": 0.9175999760627747
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 19,
+      "val_acc": 0.8935999870300293,
+      "test_acc": 0.894599974155426
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 19,
+      "val_acc": 0.9434000253677368,
+      "test_acc": 0.9477999806404114
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "k": 78,
+      "seed": 19,
+      "val_acc": 0.9631999731063843,
+      "test_acc": 0.9646000266075134
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 19,
+      "val_acc": 0.9467999935150146,
+      "test_acc": 0.9553999900817871
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 19,
+      "val_acc": 0.9678000211715698,
+      "test_acc": 0.9706000089645386
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 19,
+      "val_acc": 0.9571999907493591,
+      "test_acc": 0.9639000296592712
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 19,
+      "val_acc": 0.9646000266075134,
+      "test_acc": 0.9646999835968018
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 19,
+      "val_acc": 0.9652000069618225,
+      "test_acc": 0.9704999923706055
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "k": 196,
+      "seed": 19,
+      "val_acc": 0.9715999960899353,
+      "test_acc": 0.9736999869346619
+    }
+  ],
+  "aggregate": [
+    {
+      "strategy": "anova",
+      "budget_percent": 1,
+      "mean": 0.5748349994421005,
+      "std": 0.00294194789960168,
+      "median": 0.575549989938736,
+      "n": 20
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 2,
+      "mean": 0.7086399972438813,
+      "std": 0.003237190336876223,
+      "median": 0.7089999914169312,
+      "n": 20
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 5,
+      "mean": 0.8304849982261657,
+      "std": 0.002531749173525386,
+      "median": 0.8307999968528748,
+      "n": 20
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 10,
+      "mean": 0.8950299948453904,
+      "std": 0.0029868247612704494,
+      "median": 0.8949999809265137,
+      "n": 20
+    },
+    {
+      "strategy": "anova",
+      "budget_percent": 25,
+      "mean": 0.9626249969005585,
+      "std": 0.00193169575490511,
+      "median": 0.9627500176429749,
+      "n": 20
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 1,
+      "mean": 0.5530950009822846,
+      "std": 0.002598068570916382,
+      "median": 0.5529500246047974,
+      "n": 20
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 2,
+      "mean": 0.7232300013303756,
+      "std": 0.0031402507457660143,
+      "median": 0.7233999967575073,
+      "n": 20
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 5,
+      "mean": 0.9144349962472915,
+      "std": 0.0028866818630025096,
+      "median": 0.9149500131607056,
+      "n": 20
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 10,
+      "mean": 0.9502150058746338,
+      "std": 0.0017824551349631887,
+      "median": 0.950300008058548,
+      "n": 20
+    },
+    {
+      "strategy": "l1",
+      "budget_percent": 25,
+      "mean": 0.969200000166893,
+      "std": 0.0018444794309195147,
+      "median": 0.9690499901771545,
+      "n": 20
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 1,
+      "mean": 0.6346750020980835,
+      "std": 0.03210034961588631,
+      "median": 0.6404000222682953,
+      "n": 20
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 2,
+      "mean": 0.818545001745224,
+      "std": 0.015934227558765793,
+      "median": 0.817799985408783,
+      "n": 20
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 5,
+      "mean": 0.9461800009012222,
+      "std": 0.002040536700222832,
+      "median": 0.9459999799728394,
+      "n": 20
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 10,
+      "mean": 0.9656449973583221,
+      "std": 0.0014084149674301995,
+      "median": 0.9657999873161316,
+      "n": 20
+    },
+    {
+      "strategy": "learned",
+      "budget_percent": 25,
+      "mean": 0.972039994597435,
+      "std": 0.001294686619623387,
+      "median": 0.971750020980835,
+      "n": 20
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 1,
+      "mean": 0.35249000042676926,
+      "std": 0.05643776119402253,
+      "median": 0.35349999368190765,
+      "n": 20
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 2,
+      "mean": 0.5141799971461296,
+      "std": 0.0767375691083025,
+      "median": 0.4989499896764755,
+      "n": 20
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 5,
+      "mean": 0.7711149990558624,
+      "std": 0.047034324948497866,
+      "median": 0.7754499912261963,
+      "n": 20
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 10,
+      "mean": 0.8906949996948242,
+      "std": 0.017214487725204383,
+      "median": 0.8899499773979187,
+      "n": 20
+    },
+    {
+      "strategy": "random",
+      "budget_percent": 25,
+      "mean": 0.9571049958467484,
+      "std": 0.0046872141111124815,
+      "median": 0.9564999938011169,
+      "n": 20
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 1,
+      "mean": 0.28456000089645384,
+      "std": 0.0023018058434615967,
+      "median": 0.2853499948978424,
+      "n": 20
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 2,
+      "mean": 0.4891099989414215,
+      "std": 0.002020916505994065,
+      "median": 0.4891500025987625,
+      "n": 20
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 5,
+      "mean": 0.8313700020313263,
+      "std": 0.0026231952679101173,
+      "median": 0.8310500085353851,
+      "n": 20
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 10,
+      "mean": 0.9153849989175796,
+      "std": 0.0020163218964325265,
+      "median": 0.9151000082492828,
+      "n": 20
+    },
+    {
+      "strategy": "uniform",
+      "budget_percent": 25,
+      "mean": 0.9697700023651123,
+      "std": 0.0015532991901243724,
+      "median": 0.970300018787384,
+      "n": 20
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 1,
+      "mean": 0.5598900020122528,
+      "std": 0.002746648227165733,
+      "median": 0.5602499842643738,
+      "n": 20
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 2,
+      "mean": 0.6809700042009353,
+      "std": 0.0029250460255396027,
+      "median": 0.6802999973297119,
+      "n": 20
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 5,
+      "mean": 0.8682800024747849,
+      "std": 0.002320527927921669,
+      "median": 0.8676999807357788,
+      "n": 20
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 10,
+      "mean": 0.92015999853611,
+      "std": 0.002274432000073647,
+      "median": 0.920199990272522,
+      "n": 20
+    },
+    {
+      "strategy": "variance",
+      "budget_percent": 25,
+      "mean": 0.9634150058031082,
+      "std": 0.0011846695938768793,
+      "median": 0.9634000062942505,
+      "n": 20
+    }
+  ],
+  "sanity_checks": {
+    "metric": "test_acc",
+    "all_hard_masks_keep_exactly_k": true,
+    "n_masks_checked": 600,
+    "budget_100_max_abs_diff_to_unmasked_baseline": {},
+    "budget_100_within_tolerance": null,
+    "tolerance": 0.01,
+    "unmasked_baseline_mean": 0.970959997177124,
+    "train_val_test_content_overlap": 0,
+    "no_selection_test_overlap": true
+  },
+  "seconds": {
+    "random": 957.6586096286774,
+    "uniform": 754.7812240123749,
+    "variance": 388.797824382782,
+    "anova": 391.35043954849243,
+    "l1": 513.0536375045776,
+    "learned": 1093.7179021835327,
+    "baseline": 36.87087416648865
+  }
+}
