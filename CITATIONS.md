@@ -1,6 +1,6 @@
 # Citations
 
-Each entry has a **Status** line from a check on 2026-12-28 (automated page fetches). "Checked" covers only the details named there. Open items are left as TODO; please confirm them by hand before publishing. No code from any of these works was copied.
+Each entry has a **Status** line from a check on 2026-12-28 (automated page fetches). "Checked" covers only the details named there. Open items are marked TODO. No code from any of these works was copied.
 
 ## Closest related work
 
@@ -31,9 +31,6 @@ Each entry has a **Status** line from a check on 2026-12-28 (automated page fetc
 10. **Siemens Healthineers compressed sensing page**
     https://www.siemens-healthineers.com/magnetic-resonance-imaging/clinical-specialities/compressed-sensing (vendor marketing page; the text describes sparse sampling with iterative reconstruction and does not say whether the pattern is designed or learned; the page loaded on 2026-12-28 and does not mention a learned pattern).
     **Status:** checked.
-11. **Philips Ingenia 1.5T Evolution page**
-    Philips product page (German-language Austrian site, text pasted by the project owner): says Compressed SENSE makes scans up to 50% faster at nearly the same image quality, compared with Philips scans without Compressed SENSE. Vendor claim. TODO: exact URL and date accessed.
-    **Status:** NOT checked. The Austrian page was not found. Replace with a URL you have opened, or remove the claim from the web page.
 
 ## Background
 

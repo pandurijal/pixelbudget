@@ -46,14 +46,14 @@ export default function Page() {
               Compressed sensing MRI is sold in commercial scanners. Siemens Healthineers describes its version as sparse sampling with iterative reconstruction (<a href="https://www.siemens-healthineers.com/magnetic-resonance-imaging/clinical-specialities/compressed-sensing" rel="noopener noreferrer">product page</a>, vendor claims). {VERIFY}
             </li>
             <li>
-              Philips offers it as Compressed SENSE; its Ingenia 1.5T Evolution page claims scans up to 50% faster at nearly the same image quality, compared with Philips scans without it (vendor claim). A 2019 PLOS ONE study of routine use on a 1.5 T scanner (Sartoretti et al., PLOS ONE 14(4), e0214887; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6461228" rel="noopener noreferrer">full text</a>) reported on average 20.2% shorter scan times and 16% shorter procedure times. None of these sources describes the sampling pattern as learned. {VERIFY}
+              A 2019 PLOS ONE study of routine use of Compressed SENSE, a compressed sensing technique, on a 1.5 T scanner (Sartoretti et al., PLOS ONE 14(4), e0214887; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6461228" rel="noopener noreferrer">full text</a>) reported on average 20.2% shorter scan times and 16% shorter procedure times. Neither source describes the sampling pattern as learned. {VERIFY}
             </li>
           </ul>
           <h3>In research: learned sampling patterns</h3>
           <ul className="refs">
             <li>Learning the sampling pattern together with the reconstruction in MRI: LOUPE (Bahadir, Wang, Dalca, Sabuncu; <a href="https://arxiv.org/abs/1907.11374" rel="noopener noreferrer">arXiv 1907.11374</a>, IEEE Transactions on Computational Imaging, 2020). {VERIFY}</li>
-            <li>Privacy-preserving lensless cameras with learned masks, from EPFL (Bezzam, Vetterli, Simeoni; <a href="https://arxiv.org/abs/2211.12864" rel="noopener noreferrer">arXiv 2211.12864</a>). {VERIFY}</li>
-            <li>Sensor and algorithm co-design for wearable cameras: SACoD (Fu et al., ICCV 2021, pp. 5148&ndash;5157). {VERIFY}</li>
+            <li>Privacy-preserving lensless cameras with learned masks (Bezzam, Vetterli, Simeoni; <a href="https://arxiv.org/abs/2211.12864" rel="noopener noreferrer">arXiv 2211.12864</a>). {VERIFY}</li>
+            <li>Sensor and algorithm co-design for lensless cameras: SACoD (Fu et al., ICCV 2021, pp. 5148&ndash;5157). {VERIFY}</li>
           </ul>
     </>
   );
