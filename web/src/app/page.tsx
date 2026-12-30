@@ -4,7 +4,6 @@ import Noise from "@/components/Noise";
 import { D, SHUFFLE, label, pct } from "@/lib/data";
 
 const REPO_URL = process.env.NEXT_PUBLIC_REPO_URL;
-const VERIFY = <span className="verify">verify before publishing</span>;
 
 export default function Page() {
   const sh = SHUFFLE;
@@ -43,17 +42,17 @@ export default function Page() {
           <h3>In products</h3>
           <ul className="refs">
             <li>
-              Compressed sensing MRI is sold in commercial scanners. Siemens Healthineers describes its version as sparse sampling with iterative reconstruction (<a href="https://www.siemens-healthineers.com/magnetic-resonance-imaging/clinical-specialities/compressed-sensing" rel="noopener noreferrer">product page</a>, vendor claims). {VERIFY}
+              Compressed sensing MRI is sold in commercial scanners. Siemens Healthineers describes its version as sparse sampling with iterative reconstruction (<a href="https://www.siemens-healthineers.com/magnetic-resonance-imaging/clinical-specialities/compressed-sensing" rel="noopener noreferrer">product page</a>, vendor claims).
             </li>
             <li>
-              A 2019 PLOS ONE study of routine use of Compressed SENSE, a compressed sensing technique, on a 1.5 T scanner (Sartoretti et al., PLOS ONE 14(4), e0214887; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6461228" rel="noopener noreferrer">full text</a>) reported on average 20.2% shorter scan times and 16% shorter procedure times. Neither source describes the sampling pattern as learned. {VERIFY}
+              A 2019 PLOS ONE study of routine use of Compressed SENSE, a compressed sensing technique, on a 1.5 T scanner (Sartoretti et al., PLOS ONE 14(4), e0214887; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6461228" rel="noopener noreferrer">full text</a>) reported on average 20.2% shorter scan times and 16% shorter procedure times. Neither source describes the sampling pattern as learned.
             </li>
           </ul>
           <h3>In research: learned sampling patterns</h3>
           <ul className="refs">
-            <li>Learning the sampling pattern together with the reconstruction in MRI: LOUPE (Bahadir, Wang, Dalca, Sabuncu; <a href="https://arxiv.org/abs/1907.11374" rel="noopener noreferrer">arXiv 1907.11374</a>, IEEE Transactions on Computational Imaging, 2020). {VERIFY}</li>
-            <li>Privacy-preserving lensless cameras with learned masks (Bezzam, Vetterli, Simeoni; <a href="https://arxiv.org/abs/2211.12864" rel="noopener noreferrer">arXiv 2211.12864</a>). {VERIFY}</li>
-            <li>Sensor and algorithm co-design for lensless cameras: SACoD (Fu et al., ICCV 2021, pp. 5148&ndash;5157). {VERIFY}</li>
+            <li>Learning the sampling pattern together with the reconstruction in MRI: LOUPE (Bahadir, Wang, Dalca, Sabuncu; <a href="https://arxiv.org/abs/1907.11374" rel="noopener noreferrer">arXiv 1907.11374</a>, IEEE Transactions on Computational Imaging, 2020).</li>
+            <li>Privacy-preserving lensless cameras with learned masks (Bezzam, Vetterli, Simeoni; <a href="https://arxiv.org/abs/2211.12864" rel="noopener noreferrer">arXiv 2211.12864</a>).</li>
+            <li>Sensor and algorithm co-design for lensless cameras: SACoD (Fu et al., ICCV 2021, pp. 5148&ndash;5157).</li>
           </ul>
     </>
   );
@@ -61,11 +60,11 @@ export default function Page() {
     <>
 
           <ul className="refs">
-            <li><strong>LOUPE</strong>: learns an MRI k-space sampling pattern with a reconstruction model under a sparsity constraint. A much bigger setting than this one; its relaxation differs from the penalty used here. <a href="https://arxiv.org/abs/1907.11374" rel="noopener noreferrer">arXiv 1907.11374</a> {VERIFY}</li>
-            <li><strong>Bezzam, Vetterli, Simeoni</strong>: optimises an optical mask and a classifier end to end for lensless classification. <a href="https://arxiv.org/abs/2211.12864" rel="noopener noreferrer">arXiv 2211.12864</a> {VERIFY}</li>
-            <li><strong>SACoD</strong> (Fu et al., ICCV 2021): co-designs a coded sensor mask and a CNN for a lensless camera. {VERIFY}</li>
-            <li><strong>Lu, Seets, Gutierrez-Barragan, Ahmadi, Velten</strong>: a single-pixel camera with a learned sensing matrix under a photon-noise model. <a href="https://arxiv.org/abs/2307.15184" rel="noopener noreferrer">arXiv 2307.15184</a> {VERIFY}</li>
-            <li><strong>Background</strong>: Chakrabarti 2016 (learning sensor multiplexing by back-propagation); Jang et al. 2017 (Gumbel-softmax); Maddison et al. 2017 (the concrete distribution); MNIST (LeCun et al.). {VERIFY}</li>
+            <li><strong>LOUPE</strong>: learns an MRI k-space sampling pattern with a reconstruction model under a sparsity constraint. A much bigger setting than this one; its relaxation differs from the penalty used here. <a href="https://arxiv.org/abs/1907.11374" rel="noopener noreferrer">arXiv 1907.11374</a></li>
+            <li><strong>Bezzam, Vetterli, Simeoni</strong>: optimises an optical mask and a classifier end to end for lensless classification. <a href="https://arxiv.org/abs/2211.12864" rel="noopener noreferrer">arXiv 2211.12864</a></li>
+            <li><strong>SACoD</strong> (Fu et al., ICCV 2021): co-designs a coded sensor mask and a CNN for a lensless camera.</li>
+            <li><strong>Lu, Seets, Gutierrez-Barragan, Ahmadi, Velten</strong>: a single-pixel camera with a learned sensing matrix under a photon-noise model. <a href="https://arxiv.org/abs/2307.15184" rel="noopener noreferrer">arXiv 2307.15184</a></li>
+            <li><strong>Background</strong>: Chakrabarti 2016 (learning sensor multiplexing by back-propagation); Jang et al. 2017 (Gumbel-softmax); Maddison et al. 2017 (the concrete distribution); MNIST (LeCun et al.).</li>
           </ul>
           <p className="small muted">All code in this project was written from scratch; no code from these works was used.</p>
     </>
