@@ -20,6 +20,8 @@ Test accuracy (%), mean ± standard deviation over 20 seeds, same training setti
 
 With all 784 pixels the accuracy is 97.1.
 
+With learning rate and epochs tuned per method, the gap at 2% is 81.9% vs 72.3% (learned vs L1, the best baseline; see [research/README.md](research/README.md)).
+
 ## Results with noise
 
 Additive Gaussian noise (σ = 0, 0.1, 0.3, 0.5; pixels in [0, 1]; no clipping) on the kept pixels, 10 seeds. Top row: trained clean, tested with noise. Bottom row: mask chosen and classifier trained with the same noise as the test.
